@@ -1,0 +1,5 @@
+delta=2/100 max width [0.14614736193448420819 +/- 1.82e-22] pair 4 max midpoint error [0.00079262478451718679158 +/- 1.97e-24] pair 6
+delta=2/1000 max width [0.014608115351671762617 +/- 4.31e-22] pair 4 max midpoint error [7.9132821753704666119e-6 +/- 2.57e-26] pair 6
+delta=2/10000 max width [0.0014608049237904907752 +/- 1.15e-23] pair 4 max midpoint error [7.9131528374655280032e-8 +/- 4.74e-28] pair 6
+delta=2/100000 max width [0.00014608048576776683750 +/- 4.15e-24] pair 4 max midpoint error [7.9131515441182632011e-10 +/- 2.27e-30] pair 6
+48 primal/dual entropy brackets verified. Pair indexing is lexicographic from 1.

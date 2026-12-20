@@ -1,0 +1,10 @@
+D8–D9 7 cyclic sites, 29 states, 4 matrix entries
+D8–D9 9 cyclic sites, 76 states, 9 matrix entries
+D8–D9 11 cyclic sites, 199 states, 16 matrix entries
+D8–D9 13 cyclic sites, 521 states, 25 matrix entries
+D21–D25 rational bridge and square cancellations: 3648
+D36 connected product partitions: 336
+D34 200 rational two-block tests OK
+D64 all 81 binary constraint graphs on two pairs
+D54, D58-D66, D68-D71 exact continuum cases, states, nonzero overlap counts: 12 321 [12, 12, 12]
+Finite algebra checks only. No assertion of infinite-dimensional invertibility.

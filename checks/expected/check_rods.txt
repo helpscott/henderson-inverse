@@ -1,0 +1,8 @@
+Triangular kernels: 6 exact areas, signed-box convolution and 768 count identities passed.
+Pressure secants for field 1, a= +/- 0.25, increment 1/8
+L         lower at -0.25      upper at +0.25
+  4096      0.50437328          0.49477048
+ 16384      0.50707414          0.49295564
+ 65536      0.50774934          0.49250193
+Derivative with respect to a: 15 centered differences passed.
+Two-cavity probabilities vs. (59): 180 direct partition comparisons passed.

@@ -1,0 +1,9 @@
+FR13-FR16: 4 macro blocks x 2 independent binary cells; masks 16, conditional layers 625, four coefficients exact
+  reference double count detected on 15 masks; dropped boundary field detected on 14
+FR13-FR16: 3 macro blocks x 3 independent binary cells; masks 8, conditional layers 729, four coefficients exact
+  reference double count detected on 7 masks; dropped boundary field detected on 6
+FR13-FR16: 5 macro blocks x 2 independent binary cells; masks 32, conditional layers 3125, four coefficients exact
+  reference double count detected on 31 masks; dropped boundary field detected on 30
+FR8.1: shared-uniform negative control gives m/2, while one joint mark gives zero (m=4..1024)
+FR5-FR7: 32736 circular bad-source patterns; all boundary and power budgets passed
+All finite conditional tests passed.

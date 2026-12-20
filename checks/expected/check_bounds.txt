@@ -1,0 +1,6 @@
+Translated tent integrals: 370 exact Gram comparisons and 80 scale comparisons passed.
+Repeated tiles: 375 signed, untruncated score identities passed.
+Sliding variance identity: 9121 rational comparisons on cyclic hard rods passed.
+Grid tolerance: scalar bounds verified for m=32..512 including both parities.
+At m=32 the monotone majorants give:
+  m*gap <= 56685471/130023424 < 1/2, L1 error >= 14679971/3120562176 > 1/256.

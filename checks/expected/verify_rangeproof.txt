@@ -1,0 +1,15 @@
+a=8, theta=1/2: H(y)-H(x) signs [0.00000000000000477, 0.00000000000000478] [-0.00000000000000201, -0.00000000000000200]
+r1 [0.1028454978275, 0.1028454978276]
+r2 [0.6079768893058, 0.6079768893059]
+field [-2.8741290186715, -2.8741290186714]
+rho [0.3554111935666, 0.3554111935667]
+I0 [-0.6666021359894, -0.6666021359893]
+Gamma_min [0.2336028319603, 0.2336028319604]
+wrong field: Gamma [0.1534264097200, 0.1534264097201] Delta [3.3862943611198, 3.3862943611199]
+KS contraction, sensitivity, two density endpoints: rational bounds OK
+annulus prefix identity including end correction: 2048
+marked channels (two signs), conditional layers: 2168 joint atoms: 3752
+entropy, exterior field and pair correction comparisons: 16
+dense configurations: 16307 tail scalar inequalities: 25921
+occupancy, entropy identities, histories, clear guards: 6 912 318
+PASS. Finite rational checks only.

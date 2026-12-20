@@ -1,0 +1,11 @@
+G84-G105 exact finite rings: 8, degree: 5
+IBI_leading_coefficients 260
+IBI_nonzero 260
+actual_pair_terms 264
+cavity_coefficients 260
+correlation_layers 1986
+positions 52
+pressure_terms 40
+second_order 52
+G100 at x=3/2 (d=1): a, HNC and PY second-order errors: 3/2 15/16 -3/16
+Finite-order identities only. No convergence or radius test.

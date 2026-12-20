@@ -1,0 +1,9 @@
+X17 two distinct tests 3465
+X2 X8 periodic window and diagonal 988
+X40 forward differences 750
+X45-X47 cut identity and shift 1050
+X58-X60 replica swap 93636
+X63 dyadic inequalities 456
+X65 digit separation 4608
+X67 strict decrease 4608
+All finite identities and inequalities passed: 109561

@@ -1,0 +1,7 @@
+exponents: both constructions at 999 rational a; sample k = 2761
+K (14)-(15): all 33867 simple graphs on 1..6 labels; 27476 connected; 6706157 partitions evaluated
+L (11)-(16): 18248 labelled trees; exact endpoint budgets and degree weights; star inequalities through degree 10000
+K (23),(31): 182708 minimal-line bounds, including vacuum and self-pair cases
+K (21): 268 degree lists; 151436 Gaussian pairings; log coefficients agree with connected enumeration
+positive-weight path reduction: 33867 chord patterns on 2..7 labels
+All finite exact checks passed.

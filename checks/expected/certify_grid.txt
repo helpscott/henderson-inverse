@@ -1,0 +1,6 @@
+Integer enclosures, scale 2^88, 55 bisections per input; strict separation required.
+free lambda=0 joint exact=0/625, mean pair L1=3671/5000, all winner gaps >= 6165 x 10^-10
+free lambda=1/1000 joint exact=0/625, mean pair L1=3622/5000, all winner gaps >= 6271 x 10^-10
+periodic lambda=0 joint exact=625/625, mean pair L1=0/5000, all winner gaps >= 8158738 x 10^-10
+periodic lambda=1/1000 joint exact=600/625, mean pair L1=25/5000, all winner gaps >= 3661 x 10^-10
+Enclosed 2 x 625 x 10625 distinct field/grid scores; both penalties checked.

@@ -1,0 +1,7 @@
+T10,T11,T13: finite subset trials 48
+T55,T56: S lower and lambda_c upper at rho=3/4 98695877281/53032505600 5624893300428062720000/9740876192266211952961
+T63-T68: directly enumerated overlap terms 15120
+T63-T72: exact projected Laplace pairs 1521
+T68,T94: local iid-gap derivative tests 1386
+T90,T91: polarized contraction tests 405
+Finite checks passed. No continuum or asymptotic assertion certified.

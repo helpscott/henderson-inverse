@@ -1,0 +1,12 @@
+joint rotation tests: 2550
+independent occupancy strings: 8184
+square wave pairs: 183680
+conditional mean pairs: 10201
+renewal entropy illustrations: 3 (floating point only)
+rational projection problems: 4800
+alternating tie checks: 156
+singular split identities: 4620
+local error budgets: 2300
+normalized insertion identities: 16641
+tagged pair truncation inequalities: 1350
+finite checks passed

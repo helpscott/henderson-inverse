@@ -1,0 +1,6 @@
+cyclic shift checks: 29048 wrapped ordered pairs with multiplicity: 68028
+independent cross-block estimates: 74998
+finite sums at dyadic scales: 35
+label and triangular-partition identities: 1170 cosine obstruction: passed
+semidistance and convexity inequalities: 1000
+PASS. Finite checks only.

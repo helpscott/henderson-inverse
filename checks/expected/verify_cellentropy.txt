@@ -1,0 +1,10 @@
+J10-J11 cyclic fields, shifts and translated boxes: 45522
+J13-J14 direct phase and reallocation kernel entries: 28720
+J15,J18 occupied-pattern reference terms (60 digits): 1778
+J19-J24 deletion patterns with entropy and energy checks: 2016
+J32 thinning patterns: 1022
+J35 parity distributions: single/pair marginals agree; void and entropy differ
+J35-J37 signed perturbations and normalization entries: 1530
+J49-J52 mask/subset comparisons: 65520
+J53 patterns with at most two points: 284
+Finite checks only. No infinite-volume result is certified by this output.

@@ -1,0 +1,7 @@
+ME5  + AR9 pure rods   760 parameter-position pairs
+ME13 exact triangle / sliding counts  4235
+EN10 exact mass, field, distinct pairs, copy pairs, cubic   504
+ME   a=8  rho=1/3   h, r1, r2, weight, c, s = -2.8741290186715 0.10284549782752 0.60797688930582 0.54370716333572 0.17441310986283 -0.66728300550076
+ME   a=10  rho=1/3   h, r1, r2, weight, c, s = -3.6132570029491 0.035848165862526 0.72867102672249 0.57061871904522 0.22871821103651 -0.90841647130284
+ME   a=12  rho=1/3   h, r1, r2, weight, c, s = -4.3984130737110 0.014163569681077 0.78968539679823 0.58844515719344 0.25676489134942 -1.0612882385807
+PASS  Arb 280 bits and exact rational checks. No thermodynamic limit tested.

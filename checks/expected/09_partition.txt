@@ -1,0 +1,8 @@
+labels 1 clusterings 1 raw terms 1 disconnected zero 0 surviving 1
+labels 2 clusterings 2 raw terms 5 disconnected zero 1 surviving 3
+labels 3 clusterings 5 raw terms 41 disconnected zero 10 surviving 15
+labels 4 clusterings 15 raw terms 511 disconnected zero 106 surviving 119
+labels 5 clusterings 52 raw terms 8890 disconnected zero 1361 surviving 1343
+labels 6 clusterings 203 raw terms 203158 disconnected zero 21304 surviving 19905
+Total groupings and disconnected terms: (278, 22782)
+All symbolic and finite-distribution checks passed.

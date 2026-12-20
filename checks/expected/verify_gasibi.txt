@@ -1,0 +1,4 @@
+G25,G41,G51,G53 exact cycles, zero layers, direct cavities: 1488 372 150
+G39 fixed-density weighted Hessian entries: 58
+G69,G70 illustrative IBI steps with extra forbidden pairs: 36
+finite checks only; no continuum or asymptotic claims

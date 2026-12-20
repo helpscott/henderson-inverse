@@ -1,0 +1,13 @@
+P10,P18,P19 site deletions and occupancy patterns: 3840 32
+P22-P24 exterior tilts: 30
+P28-P30,P41-P45 marked-cell subset insertions: 16
+P47 signed vectors and sharp LP example: 19530 1
+P55 sorted masks, including ties: 390015
+P59 two length conventions: 1470
+P59c nested signed cutoff distances: 18432
+P60 exponential mass intervals and first moments: 63
+P64 ordered renewal gap products: 19607
+P72 continuous score including decision boundary: OK
+P74,P76,P78 KS identities, window layers and third orders: 3006 3024 18
+P81-P82 minimum absolute separation of normalized columns / pi >= 729611/143360
+P92-P95 budget stages and count of passed tests: 2048 2054

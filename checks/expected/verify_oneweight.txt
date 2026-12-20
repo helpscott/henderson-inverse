@@ -1,0 +1,8 @@
+L13 envelope and L32 convolution cases 4096 1200
+intersection graphs and paths with multiple shortcuts 33867 5100
+labelled trees in L46, L49 and L52 18248
+product factors, aggregated activities subsets and spin states 12 32 4096 64
+L83 labelled coordinates, same and reversed coincidences 3660 5 5
+L74 exact moving-profile derivatives 1225
+L92-L94 two-sided finite inverse identities 24
+All checks use exact finite arithmetic. No infinite-volume step is certified.

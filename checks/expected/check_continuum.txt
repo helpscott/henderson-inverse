@@ -1,0 +1,22 @@
+Free continuum stage m=2, interval length 8: 10625 pair/field candidates.
+5000 sector integrals agree with independent positive decompositions.
+Input q=(+0.00,+0.00,+0.00,+0.00), t=1.0000000, rho=0.5000000
+  lambda=0.000 recovered q=(-0.50,-0.50,-0.50,-0.50), y=0.25, F+penalty=-0.492852821, next gap=2.727E-3
+  lambda=0.001 recovered q=(-0.50,-0.50,-0.50,-0.50), y=0.25, F+penalty=-0.490352821, next gap=2.634E-3
+Input q=(+0.50,-0.25,+0.25,-0.50), t=1.0000000, rho=0.4882262
+  lambda=0.000 recovered q=(+0.00,-0.50,-0.25,-0.50), y=0.50, F+penalty=-0.492521677, next gap=8.042E-4
+  lambda=0.001 recovered q=(+0.00,-0.50,-0.25,-0.50), y=0.50, F+penalty=-0.490240427, next gap=7.730E-4
+Input q=(-0.25,+0.25,+0.00,-0.25), t=0.9470308, rho=0.5084752
+  lambda=0.000 recovered q=(-0.50,-0.25,-0.50,-0.50), y=0.50, F+penalty=-0.502871738, next gap=1.136E-4
+  lambda=0.001 recovered q=(-0.50,-0.25,-0.50,-0.50), y=0.50, F+penalty=-0.500465488, next gap=1.136E-4
+Periodic continuum stage m=2, interval length 8: 10625 pair/field candidates.
+5000 sector integrals agree with independent positive decompositions.
+Input q=(+0.00,+0.00,+0.00,+0.00), t=1.0000000, rho=0.5000000
+  lambda=0.000 recovered q=(+0.00,+0.00,+0.00,+0.00), y=1.00, F+penalty=-0.499999281, next gap=1.427E-3
+  lambda=0.001 recovered q=(+0.00,+0.00,+0.00,+0.00), y=1.00, F+penalty=-0.499999281, next gap=2.458E-3
+Input q=(+0.50,-0.25,+0.25,-0.50), t=1.0000000, rho=0.4882262
+  lambda=0.000 recovered q=(+0.50,-0.25,+0.25,-0.50), y=1.00, F+penalty=-0.511763752, next gap=1.407E-3
+  lambda=0.001 recovered q=(+0.50,-0.25,+0.25,-0.50), y=1.00, F+penalty=-0.509451252, next gap=1.501E-3
+Input q=(-0.25,+0.25,+0.00,-0.25), t=0.9470308, rho=0.5084752
+  lambda=0.000 recovered q=(-0.25,+0.25,+0.00,-0.25), y=1.00, F+penalty=-0.515604421, next gap=1.409E-3
+  lambda=0.001 recovered q=(-0.25,+0.25,+0.00,-0.25), y=1.00, F+penalty=-0.514510671, next gap=1.469E-3

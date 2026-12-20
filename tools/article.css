@@ -1,0 +1,45 @@
+/* The same article typography is used in the reader and print edition. */
+.article{--ink:#1b303f;--deep:#102e44;--teal:#006a63;--secondary:#425d6c;color:var(--ink);font:17px/1.96 "PingFang SC","Noto Sans CJK SC","Hiragino Sans GB","Microsoft YaHei",Arial,sans-serif;overflow-wrap:anywhere;word-break:normal}
+.article *{box-sizing:border-box}
+.article .katex{font-size:1.095em;color:#132e41;overflow-wrap:normal;word-break:normal}
+.article .katex *{box-sizing:content-box}
+.article .eq{margin:1.1em 0;overflow:auto;overflow-y:hidden;padding:.2em 0;line-height:1.4}
+.article .katex-display{margin:0}
+.article .katex-display>.katex{display:block;max-width:none!important;width:max-content;min-width:100%;position:relative}
+.article .katex-display>.katex>.katex-html:has(>.tag){padding:0 3.65em}
+.article .katex-display .tag{color:var(--secondary);font-size:.88em}
+.article .eq .katex-display>.katex>.base{margin:0}
+.article h1,.article h2,.article h3,.article h4,.article h5{color:var(--deep);font-weight:630;letter-spacing:.008em;text-wrap:pretty;text-align:left}
+.article h1{font-size:2em;line-height:1.36;margin:.7em 0 .26em;letter-spacing:-.024em}
+.article .head{margin:1.38em 0 .55em;line-height:1.48}
+.article .h1{font-size:1.47em;padding-top:.66em;border-top:1px solid #bdd2d2}
+.article .h2{color:var(--teal);font-size:1.22em}
+.article .h3{font-size:1.09em;letter-spacing:.028em}
+.article .h4{font-size:1.005em}
+.article p{margin:.83em 0;text-align:justify}
+.article strong{color:var(--deep);font-weight:620}
+.article a{color:var(--teal);text-decoration:underline;text-underline-offset:.19em;text-decoration-color:#97bfbb}
+.article .cite{font-weight:550;white-space:nowrap;text-decoration:none}
+.article .cite:hover,.article a:hover{text-decoration:underline;color:#073a38}
+.article .byline{font-size:.94em;line-height:1.7;margin:0 0 1.28em;color:var(--secondary);text-align:left;letter-spacing:.04em}
+.article .byline strong{font-weight:450;color:var(--secondary)}
+.article .statement,.article .notice{padding:.70em 1em;background:#eff7f5;border-left:2.5px solid #148479}
+.article .statement strong:first-child{color:var(--teal)}
+.article .notice{font-size:.93em;background:#f2f6f8;border-left-color:#83a9b6}
+.article .item{display:flex;gap:.62em;margin:.43em 0;text-align:justify}
+.article .item>span.marker{width:1.6em;flex-shrink:0;font-variant-numeric:tabular-nums;color:var(--teal);text-align:right;font-weight:600}
+.article .item>div{flex:1;min-width:0}
+.article code{font-family:Menlo,Consolas,monospace;color:#13565a;font-size:.87em;background:#eff4f7;padding:.04em .18em;box-decoration-break:clone}
+.article .tbl{margin:.98em 0;overflow:auto}
+.article table{font-size:.92em;width:100%;line-height:1.62;border-spacing:0;text-align:left;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.article table td,.article table th{border-bottom:.65px solid #c8d8dc;vertical-align:top;padding:.52em .62em}
+.article table th{background:#e7f1f2;border-top:1.6px solid #287773;color:#143b4d;font-weight:600}
+.article table tr:nth-child(even){background:#f6f9fa}
+.article table tr:last-child td{border-bottom:1px solid #9bbdbc}
+.article table:not(:has(th:nth-child(4))) td:first-child{min-width:6.7em}
+.article table td:first-child{font-weight:490}
+.article > :first-child{margin-top:0}
+.article > :last-child{margin-bottom:0}
+
+.article .roles{padding:.55em .8em;background:#eef5f4;border-left:2.5px solid #568b87;font-size:.843em;color:#36535d;text-align:left;line-height:1.62}
+.article .roles strong{color:#00584f}

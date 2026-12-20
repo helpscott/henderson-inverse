@@ -1,0 +1,6 @@
+Independent 224-bit full-grid audit. Units for scores = 1/(4*10^16).
+periodic 0 lambda 0.0 matches 0 min gap > 24661349770 /(4*10^16) extra balls 0
+periodic 0 lambda 0.001 matches 0 min gap > 25084586476 /(4*10^16) extra balls 0
+periodic 1 lambda 0.0 matches 625 min gap > 32634954599206 /(4*10^16) extra balls 0
+periodic 1 lambda 0.001 matches 600 min gap > 14647674177 /(4*10^16) extra balls 0
+All 26562500 scores, 2500 winners, and 2500 individual CSV gap bounds verified.

@@ -1,0 +1,16 @@
+At x=3, left and right derivatives -0.22313016014842982893328047076401252 0.77686983985157017106671952923598748 jump 1.0000000000000000000000000000000000
+m=32, scaled objective bound 74682358257/6710886400000 0.0111285385872423648834229
+m 32 d 20 sharper lower bound rounded down 0.0999 printed number 0.1000 printed > proven upper? True
+  original two-sided enclosure 858993455/8589934592 and 858993457/8589934592
+  in decimals 0.099999999511055648326873779296875 0.099999999743886291980743408203125
+m 64 d 24 sharper lower bound rounded down 0.1666 printed number 0.1667 printed > proven upper? True
+m 256 d 32 sharper lower bound rounded down 0.5000 printed number 0.5000 printed > proven upper? False
+m 1024 d 40 sharper lower bound rounded down 1.5999 printed number 1.6000 printed > proven upper? True
+m 4096 d 48 sharper lower bound rounded down 5.3333 printed number 5.3333 printed > proven upper? False
+m 65536 d 64 sharper lower bound rounded down 64.0000 printed number 64.0000 printed > proven upper? False
+Fixed-count reflected cross-interaction identities: 216 rational checks.
+W 16 E|N-N2|/sqrt(W) [0.403354295485864889 +/- 4.35e-19] matches to six decimals.
+W 64 E|N-N2|/sqrt(W) [0.400045955748016707 +/- 2.94e-19] matches to six decimals.
+W 256 E|N-N2|/sqrt(W) [0.399218231531688206 +/- 3.61e-19] matches to six decimals.
+W 1024 E|N-N2|/sqrt(W) [0.399011270053817692 +/- 4.78e-19] matches to six decimals.
+W 4096 E|N-N2|/sqrt(W) [0.398959527929083136 +/- 9.83e-20] matches to six decimals.

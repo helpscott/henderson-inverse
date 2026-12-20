@@ -1,0 +1,7 @@
+Equation (13) algebra, exact rational coefficients: PASS
+Renewal bridge (17) checked against direct partition sums in 64 cases: PASS
+low-density weight=0.00, mean density=0.6079769, mixture plateau=0.3696359, single-gas plateau=0.3696359
+low-density weight=0.10, mean density=0.5574638, mixture plateau=0.3337300, single-gas plateau=0.3107658
+low-density weight=0.50, mean density=0.3554112, mixture plateau=0.1901065, single-gas plateau=0.1263171
+low-density weight=0.90, mean density=0.1533586, mixture plateau=0.0464831, single-gas plateau=0.0235189
+low-density weight=1.00, mean density=0.1028455, mixture plateau=0.0105772, single-gas plateau=0.0105772

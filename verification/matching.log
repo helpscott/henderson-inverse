@@ -1,0 +1,5 @@
+AD3–4 rational ring entries   200, omitted-cross mutants detected   200
+AD11 exact tree projections   176, cases = ['h', 'h+l', 'h-l', 'l', 'short', 'two independent']
+AD10 bridge after projection and AD13 full-line multiplier   400
+AD14 synthetic rank-one test   63 sizes
+PASS  Finite lattice and algebraic analogues only.

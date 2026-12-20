@@ -1,0 +1,32 @@
+root: contraction + residual < .30, determinant < -.25
+pivot 0 >= 461 / 1000
+pivot 1 >= 195 / 1000
+pivot 2 >= 41 / 1000
+pivot 3 >= 45 / 1000
+chart 0 1 depth 0 boxes 2 vertices 2 split 2
+chart 0 1 depth 1 boxes 16 vertices 42 split 8
+chart 0 1 depth 2 boxes 64 vertices 141 split 0
+chart 1 1 depth 0 boxes 2 vertices 2 split 2
+chart 1 1 depth 1 boxes 16 vertices 26 split 14
+chart 1 1 depth 2 boxes 112 vertices 205 split 28
+chart 1 1 depth 3 boxes 224 vertices 385 split 33
+chart 1 1 depth 4 boxes 264 vertices 453 split 34
+chart 1 1 depth 5 boxes 272 vertices 449 split 31
+chart 1 1 depth 6 boxes 248 vertices 417 split 33
+chart 1 1 depth 7 boxes 264 vertices 427 split 33
+chart 1 1 depth 8 boxes 264 vertices 437 split 32
+chart 1 1 depth 9 boxes 256 vertices 429 split 15
+chart 1 1 depth 10 boxes 120 vertices 217 split 0
+chart 2 1 depth 0 boxes 1 vertices 1 split 1
+chart 2 1 depth 1 boxes 8 vertices 18 split 6
+chart 2 1 depth 2 boxes 48 vertices 105 split 2
+chart 2 1 depth 3 boxes 16 vertices 45 split 0
+chart 2 -1 depth 0 boxes 1 vertices 1 split 1
+chart 2 -1 depth 1 boxes 8 vertices 8 split 8
+chart 2 -1 depth 2 boxes 64 vertices 125 split 2
+chart 2 -1 depth 3 boxes 16 vertices 45 split 0
+chart 3 1 depth 0 boxes 2 vertices 2 split 2
+chart 3 1 depth 1 boxes 16 vertices 23 split 15
+chart 3 1 depth 2 boxes 120 vertices 217 split 4
+chart 3 1 depth 3 boxes 32 vertices 81 split 0
+boxes,excluded leaves,local leaves,vertices,grid points: 2456 2107 43 4303 10632800

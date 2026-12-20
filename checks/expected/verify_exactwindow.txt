@@ -1,0 +1,4 @@
+Q31,Q38,Q46 exact checks: states, recursions, subsets, failures without residual: 96 282 5256 279
+Q53,Q54 16-site matching: states, distinct count rows, Newton updates: 65536 1876 5
+three pair bins, density, log partition, signed energy: max absolute residual < 1e-54; changed last shell > 1e-5
+finite checks only; no asymptotic or continuum validation

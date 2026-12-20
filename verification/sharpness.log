@@ -1,0 +1,8 @@
+ME23 marginals 130 clippings 512 finite KL bounds 35 omitted layers detected 64
+ME24 phase shifts 1000 TV witness denominator 816
+ME22/25 tangent, max likelihood and rejection of opposite sign 99
+ME26 reset-kernel marginal estimates 171
+ME28-31 visible binary configurations 8160 window sizes 8 shifts per window 3
+ME34-35 triple cells 42504 signed atoms 89814 pair projections 38448 shifts 353760
+ME32-33 binary rare-event bounds 1432 entropy scaling tests 112
+PASS  Finite checks only. No assertion about an infinite-volume optimizer.

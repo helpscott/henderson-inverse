@@ -1,0 +1,19 @@
+gap 5 : 2048 noise strings
+ p = 1/5  covariance = 262144/244140625
+ p = 1/3  covariance = 512/531441
+ p = 1/2  covariance = 1/4096
+ p = 5/6  covariance = 125/2176782336
+ polynomial identity checked in every coefficient
+gap 6 : 4096 noise strings
+ p = 1/5  covariance = 0
+ p = 1/3  covariance = 0
+ p = 1/2  covariance = 0
+ p = 5/6  covariance = 0
+ polynomial identity checked in every coefficient
+gap 7 : 8192 noise strings
+ p = 1/5  covariance = 0
+ p = 1/3  covariance = 0
+ p = 1/2  covariance = 0
+ p = 5/6  covariance = 0
+ polynomial identity checked in every coefficient
+All support checks passed.

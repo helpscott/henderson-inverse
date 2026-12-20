@@ -1,0 +1,40 @@
+Z10 r/3 = 4 /3  extra 2^( 0 /3)  approx interval 0.5797846671 0.5798106001
+Z10 r/3 = 2 /3  extra 2^( 0 /3)  approx interval 0.7131631996 0.7131850562
+Z10 r/3 = -2 /3  extra 2^( 0 /3)  approx interval 2.3191895871 2.3191914808
+Z10 r/3 = 8 /3  extra 2^( 4 /3)  approx interval 1.1231375641 1.1232201769
+Z21 certified bracket 0.74 < w < 0.77 at all interval corners
+Z63–Z64 derivative and 51000 strict discrete comparisons OK
+Z30 all integer autocorrelations checked through N=1024
+Z52 exactly matched 384 rational responses in auxiliary examples
+tilted quartic endpoint gaps: [0.00311552, 0.01810905] [-0.01983821, -0.00541923]
+tilted quartic 25 rational cells covering [3/100,11/200] {'Cy': [2.43369610, 2.55123386], 'Cw': [0.62528963, 0.65711839], 'Y': [0.85657500, 0.86545000], 'W': [0.73000000, 0.78000000], 'Mp': [0.77308800, 0.77372070], 'a': [0.70185415, 0.73668046], 'b': [1.72503110, 1.72752361], 'N': [0.57886329, 0.57969969], 'drive': [0.01234110, 0.02569940], 'Eprime': [0.42920955, 0.45402456], 'M': [0.02318955, 0.04253554], 'mean': [0.20621185, 0.26460119], 'P': [0.71495312, 0.72592203], 'diff': [-0.02121223, 0.01950301], 'slope': [-1.00611954, -0.85588661]}
+Z83-84 exact variance identities for 100 rational laws
+Z89 integer Fourier and sign-flip formulas for all 510 sign strings up to N=8
+Z103 numerical equal-slope checks at 17 lambda values near eight
+Z97 quadratic leading term checked in the free hard-rod case
+Z118-119 two contact jump polynomials, exact finite differences: 135
+Z116 triangular counting check with the lattice diagonal: 162
+Z117 nearest positive values with relative errors up to 1/3: 240
+Z130 rational prefix identities: 15360
+Z133-134 signed finite translation inequalities: 3586
+Z135-139 rational scale, rounding, deletion and separation checks: 1049
+Z144-149 reflection-pair checks and absolute-error contractions: 26208 9528
+Z150 translated first-endpoint restrictions, 1D/2D/3D finite tori: 45
+Z146a-b retained endpoints, signed laws, unchanged pair marginals: 388 128 1236
+Z154-155 constant-count laws, first and ordered pair density bounds: 36 924
+Z166-177 continuous hard-rod step energies, clipped logarithm and pressure checks: 343
+Z178-188 finite Gibbs laws, ordered distances, forbidden removals, inverse checks: 144 936 72 27648
+Z189-191 rational triangle checks: 39366
+Z198a discontinuous-kernel atom/bin determinant checks: 15
+Z210 finite prefixes with simultaneous pointwise identity: 10240
+Z222 equal adaptive exact point/bin reads in polynomial toy model: 896
+Z228 rational finite hard-pair relaxation checks: 180
+Z241-Z245 joint microstates and marks, rational entropy intervals: 4096
+Z248-Z252 states, proposal graphs, distinct matchings: 1404 4384 160
+Z264-Z269 clipped finite Gibbs configurations and entropy bounds: 4101
+Z271-Z272 moment identities and finite gap lists: 2 19530
+Z275 eventually constant rational observation streams: 2187
+Z280-Z284 counts, history-kernel inequalities and exponents: 12818 4096 136
+Z288 site laws and directed edge pairs by vertex count: (140, [1056, 3358, 2812])
+Z291-Z301 replacement comparisons and empty-bin log bounds: 15150 50
+Finite checks only. The infinite-volume steps need independent proof review.

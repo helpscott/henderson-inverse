@@ -1,0 +1,41 @@
+residual ([1.4541e-14 +/- 8.43e-19], [-1.0623e-13 +/- 4.58e-18]) det [-0.2823632507 +/- 6.63e-11]
+box
+[-0.43811448392 +/- 4.27e-12]
+[-0.38234072686 +/- 3.44e-12]
+values
+([0.20255000419 +/- 2.97e-12], [0.78686258010 +/- 8.95e-12], [0.29019098569 +/- 8.66e-12], [1.0992159634 +/- 2.37e-11], [0.4275579624 +/- 5.10e-11], [0.4579179655 +/- 5.09e-11], [0.68058255356 +/- 8.50e-12])
+contraction and margin [+/- 1.68e-10] [0.19610 +/- 3.00e-6]
+contraction and margin [+/- 2.10e-10] [0.28423 +/- 6.11e-6]
+H/Q bound [0.80 +/- 6.51e-3]
+Hessian pivots
+[0.46117772747958648930458972851435343424479167 +/- 2.96e-45]
+[0.19578600728816321672043288380731407813942578 +/- 3.45e-45]
+[0.041271978789874620083531638999740307438205626 +/- 4.53e-46]
+[0.036047246388579846875506769663178168642241764 +/- 2.14e-46]
+chart 0 1 depth 0 boxes 2 vertices 2 split 2
+chart 0 1 depth 1 boxes 16 vertices 42 split 8
+chart 0 1 depth 2 boxes 64 vertices 141 split 0
+chart 1 1 depth 0 boxes 2 vertices 2 split 2
+chart 1 1 depth 1 boxes 16 vertices 26 split 14
+chart 1 1 depth 2 boxes 112 vertices 205 split 28
+chart 1 1 depth 3 boxes 224 vertices 385 split 33
+chart 1 1 depth 4 boxes 264 vertices 453 split 34
+chart 1 1 depth 5 boxes 272 vertices 449 split 31
+chart 1 1 depth 6 boxes 248 vertices 417 split 33
+chart 1 1 depth 7 boxes 264 vertices 427 split 33
+chart 1 1 depth 8 boxes 264 vertices 437 split 32
+chart 1 1 depth 9 boxes 256 vertices 429 split 15
+chart 1 1 depth 10 boxes 120 vertices 217 split 0
+chart 2 1 depth 0 boxes 1 vertices 1 split 1
+chart 2 1 depth 1 boxes 8 vertices 18 split 6
+chart 2 1 depth 2 boxes 48 vertices 105 split 2
+chart 2 1 depth 3 boxes 16 vertices 45 split 0
+chart 2 -1 depth 0 boxes 1 vertices 1 split 1
+chart 2 -1 depth 1 boxes 8 vertices 8 split 8
+chart 2 -1 depth 2 boxes 64 vertices 125 split 2
+chart 2 -1 depth 3 boxes 16 vertices 45 split 0
+chart 3 1 depth 0 boxes 2 vertices 2 split 2
+chart 3 1 depth 1 boxes 16 vertices 23 split 15
+chart 3 1 depth 2 boxes 120 vertices 217 split 4
+chart 3 1 depth 3 boxes 32 vertices 81 split 0
+boxes,excluded leaves,local leaves,vertices,grid points: 2456 2107 43 4303 10632800

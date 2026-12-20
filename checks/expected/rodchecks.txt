@@ -1,0 +1,19 @@
+Rod convolution identities: PASS
+a=7, h=-2.527088287224, z=0.079891302478, low=0.213346087251, high=0.462970100346, max=0.111899114950
+  finite block upper bounds before subtracting z:
+    L=   10, value=0.2487546439, difference=0.1368555289
+    L=  100, value=0.1298158505, difference=0.0179167356
+    L= 1000, value=0.1141605420, difference=0.0022614271
+    L=10000, value=0.1121176479, difference=0.0002185330
+a=8, h=-2.874129018671, z=0.056465298313, low=0.102845497828, high=0.607976889306, max=0.072326427727
+  finite block upper bounds before subtracting z:
+    L=   10, value=0.2385963027, difference=0.1662698750
+    L=  100, value=0.0900112643, difference=0.0176848366
+    L= 1000, value=0.0740211621, difference=0.0016947344
+    L=10000, value=0.0724953136, difference=0.0001688858
+a=10, h=-3.613257002949, z=0.026963882250, low=0.035848165863, high=0.728671026722, max=0.030755582897
+  finite block upper bounds before subtracting z:
+    L=   10, value=0.2504963807, difference=0.2197407978
+    L=  100, value=0.0505690248, difference=0.0198134419
+    L= 1000, value=0.0327139746, difference=0.0019583917
+    L=10000, value=0.0309511979, difference=0.0001956150

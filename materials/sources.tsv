@@ -1,0 +1,22 @@
+id	code	type	source	lines	title	sha256
+Guide	导读	总览	materials/Guide.md	86	从二体统计到成对相互作用	3830c04950d7bc9a42d6a6a46ea1a0922ccb9f75c421b4595dc278fc7a7a03df
+Vol1	Ⅰ	主稿	papers/01.md	205	一般存在性与最大熵的取等条件	f7b36bc520609b3e0709deba9f90dca8862407599be95d0f0a190780de5352ae
+Vol2	Ⅱ	主稿	papers/02.md	396	分箱数据的构造性反演与最少极限层数	4e57f28dbaffd5f4b7a58b5ad69263f4acc583cad6db4fa37ff6d4da419ccefc
+Vol3	Ⅲ	主稿	papers/03.md	160	普通硬核下，局部二体观测仍不足以整列恢复全局势	da64fd368bae4ddd237b6f3d2e6528ea47a1f492406959847768f037ca2e28f0
+Vol4	Ⅳ	主稿	papers/04.md	266	热力学读数与全局可恢复性	529fcdafbed21f499625cb1f15b89be6fe4dd3566194795c865082b1e5dc18ca
+Vol5	Ⅴ	主稿	papers/05.md	476	全距离稳定性、有限窗口与最优误差阶	cb0282d0437eb6621b3f8b3656eadddb8fb8fabd3c9b4bf6614e4d2b94c46a20
+Vol6	Ⅵ	主稿	papers/06.md	401	固定密度下的低密度反演与迭代玻尔兹曼反演	f41b1578932006483fb4672e341efc201ada7f642f43084025e34eaba18afe8e
+EN	EN	共用	proofs/EN.md	189	一般最大熵等式的独立推导	09afe199196bbee9fca8156895989e2c10e9411552d21c4e6efd4adee8362929
+VB	VB	共用	proofs/VB.md	139	变分取等、条件分布与唯一性	0007abc0aeab27022918932cd079445ba3092864883080f3de598cd3beafbbbb
+PC	PC	共用	proofs/PC.md	116	联合改变场与成对势时的加权曲率	799fef8d15bae4f5aad0f05ad14e006d9d3599c563916d6dddf46363a0d68122
+ME	ME	共用	proofs/ME.md	645	最大熵律唯一而成对势不存在	951872cf3483151026e9c6d91e8019e8507f06fcf6b799bb3671607ddea8f62b
+SR	SR	共用	proofs/SR.md	162	从总量、候选分布或熵记录恢复全局势	37dd33fce4caa7c05c4fb2f53e65ca0801fc915e7602aa63e9d4cb7bd91f85a6
+AR	AR	技术	proofs/AR.md	170	硬杆、周期剖面与可重复的支撑区间	31a952542cafb8038be0a9bb0c9488f5ea089bb6cfa5139799154b3402471dcf
+K	K	技术	lemmas/K.md	208	K　长程估计的命题及所引公式	e0d20c2604ee60cfad5890b78686dbf1d8df5cbcf8f5d9a82f7381a9caf9774f
+AK	AK	技术	proofs/AK.md	369	长程涨落估计	4002e1b2514d7d278fd611de440b71b599cb4d62d2b5f167523cdcc969f0e4eb
+AD	AD	技术	proofs/AD.md	242	从固定密度响应到精确匹配	034e3873fce15e013d2c6290f8602efed1b2268bbfaf5e2ca2f9d90778df6262
+AZ	AZ	技术	proofs/AZ.md	324	局部读取为何不能保证全局整列反演	f01895a38912d12c72c4ff36604a62687ec241efeaeb76e2e81b7e918b4170e5
+H	H	附录	lemmas/H.md	978	H　第四篇变密度下界所用的热力学引理	05446911018f89a39f51e33a9aba5ad437ae38319aab80ec4f50efba57f32cce
+HR	H-R	附录	lemmas/H-refs.md	703	H 所引的公式和局部引理	34b4ccee9aab5dbd7fc128d4baeb49cc8c1476259a66bed57b086d17dcdc7e88
+Review	复核	复核	materials/Review.md	51	证明状态与独立复核重点	2f1d02d378d30bf0638560e3c0a17fd82fa87860a4362020d81eda253efd801b
+Ref	文献	复核	materials/References.md	31	相关文献与本集的研究边界	f7c4c0a903270cc02b9830dce7bab30f4d06061d919811bf11059483785097dd

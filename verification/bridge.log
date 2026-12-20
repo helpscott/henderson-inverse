@@ -1,0 +1,5 @@
+PC3-5 exact, Gibbs arrays 36 supported configurations 810
+Detected quartic-term deletion 36 and spurious one-half (V.5) 36
+VB6 joint/marginal and Jensen checks, configurations 896
+II.5 zero mass, zero one-body and signed displacement tests 820
+PASS  Exact rational insertion tests, 196-bit interval checks for logarithms.

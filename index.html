@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data:; img-src 'self' file: data:; style-src 'self' file: 'unsafe-inline'; font-src 'self' file: data:; script-src 'self' file:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Henderson 逆问题 · 六篇手稿 · Yuchuan Shi</title>
+<link rel="stylesheet" href="tools/katex/katex.min.css">
+<link rel="stylesheet" href="tools/article.css">
+<link rel="stylesheet" href="tools/reader.css">
+<script defer src="tools/library.js"></script>
+<script defer src="tools/pages.js"></script>
+<script defer src="tools/katex/katex.js"></script>
+<script defer src="tools/format.js"></script>
+<script defer src="tools/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">跳至正文</a>
+<div class="layout">
+<aside id="library" aria-label="全书目录与检索">
+  <div class="identity">
+    <a class="brand" href="#Guide">Henderson <span>逆问题</span></a>
+    <button class="compact" id="close" title="收起目录" aria-label="收起目录">×</button>
+    <p>Yuchuan Shi　香港科技大学（广州）</p>
+  </div>
+  <div class="find">
+    <label for="search">检索六篇正文、证明和附录</label>
+    <input type="search" id="search" placeholder="式号、标题或正文　/ " autocomplete="off" spellcheck="false">
+    <div id="hint">试查 式 H3、引理 H3 或 定理 Z1</div>
+  </div>
+  <div class="tabs"><button id="main" aria-pressed="true">六篇主稿</button><button id="support" aria-pressed="false">证明附录</button><button id="found" aria-pressed="false">结果</button></div>
+  <nav id="shelf" aria-label="文稿列表"></nav>
+  <div class="shelfFoot"><a href="Henderson-six.pdf" target="_blank" rel="noopener">合订 PDF ↗</a><a href="#Review">复核说明</a></div>
+</aside>
+<main id="panel">
+  <div class="bar">
+    <button id="menu" class="compact" aria-controls="library" aria-expanded="false">目录</button>
+    <a id="crumb" href="#Guide">导读</a>
+    <div class="actions"><a id="pdf" href="Henderson-six.pdf">PDF</a><a id="src" href="materials/Guide.md">源文</a>
+      <button id="jump" title="显示当前行号，点击复制短定位"></button></div>
+    <div id="meter"></div>
+  </div>
+  <div id="content" tabindex="-1">
+    <div class="eyebrow"><span id="family"></span><span id="flag">候选证明　·　供独立评阅</span></div>
+    
+    
+    <article class="article" id="article"></article>
+    <nav id="pager" aria-label="上一篇与下一篇"></nav>
+    <footer>v1.0.0　·　2026.12.19　·　候选证明，待独立复核<br>Yuchuan Shi 确定研究方向、提出问题并组织研究。主要数学推导、文稿整理和验证均由 AI 完成。</footer>
+  </div>
+</main>
+<aside id="outline" aria-label="篇内目录">
+  <div class="label">本篇目录</div>
+  <nav id="toc" aria-label="跳转至章节"></nav>
+  <div class="label">相关章节</div>
+  <div id="related"></div>
+  <p>青绿色式号可跳转到公式。返回时可用浏览器的后退键。</p>
+</aside>
+</div>
+<div id="shade" hidden></div>
+<div role="status" id="toast" hidden></div>
+<noscript>阅读器使用本地 JavaScript 排版公式。也可<a href="Henderson-six.pdf">直接打开合订 PDF</a>。</noscript>
+</body></html>

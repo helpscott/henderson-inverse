@@ -1,0 +1,4 @@
+Random links: 5 Hamiltonians, 2560 marked configurations, 1212 positive conditional sectors.
+Exact first/pair moment checks: 210. KL chain and entropy difference: 10 cases passed.
+Orthogonal projections: three pairs, 12 mixed differences and exact total variance passed.
+Negative control: omitting the isolated count-square factor changes the law.

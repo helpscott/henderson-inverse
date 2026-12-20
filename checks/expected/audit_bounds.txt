@@ -1,0 +1,11 @@
+m=   32 d=20 common m*gap upper 0.0111285385872 original lower 0.0624999998836 wider lower 0.0999999995111 weighted wider upper 7.63055865605e-07 (decimals rounded)
+m=   64 d=24 common m*gap upper 0.00569062873931 original lower 0.0625 wider lower 0.166666666667 weighted wider upper 7.94728597005e-08 (decimals rounded)
+m=  256 d=32 common m*gap upper 0.0030770510149 original lower 0.0625 wider lower 0.5 weighted wider upper 9.31322574615e-10 (decimals rounded)
+m= 1024 d=40 common m*gap upper 0.00259531861812 original lower 0.0625 wider lower 1.6 weighted wider upper 1.16415321827e-11 (decimals rounded)
+m= 4096 d=48 common m*gap upper 0.00248561439605 original lower 0.0625 wider lower 5.33333333333 weighted wider upper 1.51582450295e-13 (decimals rounded)
+m=16384 d=56 common m*gap upper 0.00245885889536 original lower 0.0625 wider lower 18.2857142857 weighted wider upper 2.03012210217e-15 (decimals rounded)
+m=65536 d=64 common m*gap upper 0.00245221192986 original lower 0.0625 wider lower 64 weighted wider upper 2.77555756156e-17 (decimals rounded)
+997 exact stages with two widths each. The proof covers all m>=32.
+eps 1/4096 A <= 7/512 B <= 3/512 ||f||_1 <= 7/2048 ||h||_1 <= 693/20480
+Affine calibration identities with exact interval moments treated symbolically:
+Bounds and coefficient checks passed. No simulation of undecidability.

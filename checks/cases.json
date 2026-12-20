@@ -1,0 +1,388 @@
+{
+  "checks": {
+    "path": "E/checks.py",
+    "profile": "core",
+    "topic": "E",
+    "args": []
+  },
+  "rodchecks": {
+    "path": "E/rodchecks.py",
+    "profile": "core",
+    "topic": "E",
+    "args": []
+  },
+  "renewal": {
+    "path": "E/renewal.py",
+    "profile": "core",
+    "topic": "E",
+    "args": []
+  },
+  "supplement": {
+    "path": "E/supplement.py",
+    "profile": "core",
+    "topic": "E",
+    "args": []
+  },
+  "check_inversion": {
+    "path": "R/check_inversion.py",
+    "profile": "core",
+    "topic": "R",
+    "args": []
+  },
+  "check_links": {
+    "path": "R/check_links.py",
+    "profile": "core",
+    "topic": "R",
+    "args": []
+  },
+  "check_rods": {
+    "path": "R/check_rods.py",
+    "profile": "core",
+    "topic": "R",
+    "args": []
+  },
+  "check_continuum": {
+    "path": "R/check_continuum.py",
+    "profile": "core",
+    "topic": "R",
+    "args": []
+  },
+  "check_grid": {
+    "path": "R/check_grid.py",
+    "profile": "core",
+    "topic": "R",
+    "args": []
+  },
+  "check_bounds": {
+    "path": "R/check_bounds.py",
+    "profile": "core",
+    "topic": "R",
+    "args": []
+  },
+  "check_adjustment": {
+    "path": "R/check_adjustment.py",
+    "profile": "core",
+    "topic": "R",
+    "args": []
+  },
+  "certify_grid": {
+    "path": "R/certify_grid.py",
+    "profile": "core",
+    "topic": "R",
+    "args": []
+  },
+  "export_grid": {
+    "path": "R/export_grid.py",
+    "profile": "core",
+    "topic": "R",
+    "args": []
+  },
+  "check_center_partition": {
+    "path": "I/check_center_partition.py",
+    "profile": "core",
+    "topic": "I",
+    "args": []
+  },
+  "check_information": {
+    "path": "I/check_information.py",
+    "profile": "core",
+    "topic": "I",
+    "args": []
+  },
+  "check_return": {
+    "path": "I/check_return.py",
+    "profile": "core",
+    "topic": "I",
+    "args": []
+  },
+  "check_spectral": {
+    "path": "I/check_spectral.py",
+    "profile": "core",
+    "topic": "I",
+    "args": []
+  },
+  "check_theorem_i": {
+    "path": "I/check_theorem_i.py",
+    "profile": "core",
+    "topic": "I",
+    "args": []
+  },
+  "crosscheck": {
+    "path": "I/crosscheck.py",
+    "profile": "core",
+    "topic": "I",
+    "args": []
+  },
+  "independent_checks_exact": {
+    "path": "I/independent_checks_exact.py",
+    "profile": "core",
+    "topic": "I",
+    "args": []
+  },
+  "verify_amplification": {
+    "path": "series/verify_amplification.py",
+    "profile": "core",
+    "topic": "Z",
+    "args": []
+  },
+  "verify_cellentropy": {
+    "path": "series/verify_cellentropy.py",
+    "profile": "core",
+    "topic": "J",
+    "args": []
+  },
+  "verify_exactwindow": {
+    "path": "series/verify_exactwindow.py",
+    "profile": "core",
+    "topic": "Q",
+    "args": []
+  },
+  "verify_fullwindow": {
+    "path": "series/verify_fullwindow.py",
+    "profile": "core",
+    "topic": "F",
+    "args": []
+  },
+  "verify_gasibi": {
+    "path": "series/verify_gasibi.py",
+    "profile": "core",
+    "topic": "G",
+    "args": []
+  },
+  "verify_gasseries": {
+    "path": "series/verify_gasseries.py",
+    "profile": "core",
+    "topic": "G",
+    "args": []
+  },
+  "verify_ibistability": {
+    "path": "series/verify_ibistability.py",
+    "profile": "core",
+    "topic": "T",
+    "args": []
+  },
+  "verify_kacbounds": {
+    "path": "series/verify_kacbounds.py",
+    "profile": "core",
+    "topic": "K",
+    "args": []
+  },
+  "verify_limits": {
+    "path": "series/verify_limits.py",
+    "profile": "core",
+    "topic": "Y",
+    "args": []
+  },
+  "verify_limsup": {
+    "path": "series/verify_limsup.py",
+    "profile": "core",
+    "topic": "U",
+    "args": []
+  },
+  "verify_macrocounts": {
+    "path": "series/verify_macrocounts.py",
+    "profile": "core",
+    "topic": "M",
+    "args": []
+  },
+  "verify_oneweight": {
+    "path": "series/verify_oneweight.py",
+    "profile": "core",
+    "topic": "L",
+    "args": []
+  },
+  "verify_pairtransfer": {
+    "path": "series/verify_pairtransfer.py",
+    "profile": "core",
+    "topic": "D",
+    "args": []
+  },
+  "verify_phases": {
+    "path": "series/verify_phases.py",
+    "profile": "core",
+    "topic": "W",
+    "args": []
+  },
+  "verify_plateau": {
+    "path": "series/verify_plateau.py",
+    "profile": "core",
+    "topic": "X",
+    "args": []
+  },
+  "verify_rangeproof": {
+    "path": "series/verify_rangeproof.py",
+    "profile": "core",
+    "topic": "B",
+    "args": []
+  },
+  "verify_shape": {
+    "path": "series/verify_shape.py",
+    "profile": "core",
+    "topic": "H",
+    "args": []
+  },
+  "verify_slow": {
+    "path": "series/verify_slow.py",
+    "profile": "core",
+    "topic": "S",
+    "args": []
+  },
+  "verify_sparseprobe": {
+    "path": "series/verify_sparseprobe.py",
+    "profile": "core",
+    "topic": "P",
+    "args": []
+  },
+  "verify_spike": {
+    "path": "series/verify_spike.py",
+    "profile": "core",
+    "topic": "N",
+    "args": []
+  },
+  "verify_thermo": {
+    "path": "series/verify_thermo.py",
+    "profile": "core",
+    "topic": "H",
+    "args": []
+  },
+  "verify_thermowindow": {
+    "path": "series/verify_thermowindow.py",
+    "profile": "core",
+    "topic": "O",
+    "args": []
+  },
+  "verify_transfer": {
+    "path": "series/verify_transfer.py",
+    "profile": "core",
+    "topic": "V",
+    "args": []
+  },
+  "verify_zero_mode": {
+    "path": "series/verify_zero_mode.py",
+    "profile": "core",
+    "topic": "K Z",
+    "args": []
+  },
+  "shape_arb": {
+    "path": "series/shape_arb.py",
+    "profile": "arb",
+    "topic": "H",
+    "args": []
+  },
+  "harmonic_arb": {
+    "path": "series/harmonic_arb.py",
+    "profile": "arb",
+    "topic": "H",
+    "args": []
+  },
+  "audit_bounds": {
+    "path": "extras/audit_bounds.py",
+    "profile": "core",
+    "topic": "RC",
+    "args": []
+  },
+  "audit_freeze": {
+    "path": "extras/audit_freeze.py",
+    "profile": "core",
+    "topic": "RD",
+    "args": []
+  },
+  "audit_grid": {
+    "path": "extras/audit_grid.py",
+    "profile": "arb",
+    "topic": "R",
+    "args": [
+      "../R/grid.csv"
+    ]
+  },
+  "audit_entropy": {
+    "path": "extras/audit_entropy.py",
+    "profile": "arb",
+    "topic": "R",
+    "args": []
+  },
+  "check_calibration": {
+    "path": "extras/check_calibration.py",
+    "profile": "arb",
+    "topic": "RF",
+    "args": []
+  },
+  "check_report": {
+    "path": "extras/check_report.py",
+    "profile": "arb",
+    "topic": "RC",
+    "args": []
+  },
+  "01_exact": {
+    "path": "analytic/01_exact.py",
+    "profile": "core",
+    "topic": "KX LX",
+    "args": []
+  },
+  "02_rod": {
+    "path": "analytic/02_rod.py",
+    "profile": "arb",
+    "topic": "KX",
+    "args": []
+  },
+  "03_condition": {
+    "path": "analytic/03_condition.py",
+    "profile": "core",
+    "topic": "FR",
+    "args": []
+  },
+  "04_operators": {
+    "path": "analytic/04_operators.py",
+    "profile": "core",
+    "topic": "FR",
+    "args": []
+  },
+  "05_coupling": {
+    "path": "analytic/05_coupling.py",
+    "profile": "arb",
+    "topic": "AC",
+    "args": []
+  },
+  "06_independent": {
+    "path": "analytic/06_independent.py",
+    "profile": "core",
+    "topic": "FR DR",
+    "args": []
+  },
+  "07_support": {
+    "path": "analytic/07_support.py",
+    "profile": "core",
+    "topic": "FR",
+    "args": []
+  },
+  "08_projection": {
+    "path": "analytic/08_projection.py",
+    "profile": "core",
+    "topic": "DR",
+    "args": []
+  },
+  "09_partition": {
+    "path": "analytic/09_partition.py",
+    "profile": "core",
+    "topic": "C4",
+    "args": []
+  },
+  "10_wick": {
+    "path": "analytic/10_wick.py",
+    "profile": "core",
+    "topic": "C4",
+    "args": []
+  },
+  "11_coefficient": {
+    "path": "analytic/11_coefficient.py",
+    "profile": "arb",
+    "topic": "DR",
+    "args": []
+  },
+  "check_errata": {
+    "path": "extras/check_errata.py",
+    "profile": "core",
+    "topic": "N G K L Z",
+    "args": []
+  }
+}

@@ -1,0 +1,9 @@
+7-bit noise masks: 128 ambiguous N2 projections: [(1, 0, 0, 0, 0)]
+N2 plus i+3: all 64 projections determine the active last cell.
+witness (-3..3): 0100000 -> excluded, 0100001 -> included
+Exact Riccati + integration coefficient checks: 15 modes, orders 1..31
+d=0.33333333, g=1.00  response=0.02492762632719 series=0.02492762632719 abs.diff=3.82e-17
+d=0.20000000, g=2.00  response=0.01649428728089 series=0.01649428728089 abs.diff=8.64e-16
+d=0.50000000, g=4.00  response=0.19396315713340 series=0.19396315713348 abs.diff=7.31e-14
+d=0.72000000, g=5.00  response=0.46323793498036 series=0.46323793498036 abs.diff=1.55e-15
+All checks passed. Quadratures are floating-point checks, not certified interval bounds.

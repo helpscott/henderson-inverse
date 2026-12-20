@@ -1,0 +1,10 @@
+cells (1, 5) n -1 outer sectors 189 detected separate-field mistakes 0
+cells (1, 5) n 0 outer sectors 3 detected separate-field mistakes 3
+cells (1, 5) n 1 outer sectors 1 detected separate-field mistakes 1
+Correct frozen tower cancellation 193 of 193 | nonzero after applying true kernel 148 | nonzero with separately frozen fields 4
+cells (2, 3) n -1 outer sectors 168 detected separate-field mistakes 0
+cells (2, 3) n 0 outer sectors 24 detected separate-field mistakes 24
+cells (2, 3) n 1 outer sectors 3 detected separate-field mistakes 3
+cells (2, 3) n 2 outer sectors 1 detected separate-field mistakes 1
+Correct frozen tower cancellation 196 of 196 | nonzero after applying true kernel 172 | nonzero with separately frozen fields 28
+Feasible states 987 | integral f_1^2=1/6 | integral |f_1|=2/3.

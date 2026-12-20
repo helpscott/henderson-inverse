@@ -1,0 +1,42 @@
+@page{size:A4;margin:0}
+html,body{margin:0;padding:0;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.sheet{position:relative;box-sizing:border-box;width:210mm;height:296.85mm;break-after:page;border:0}
+.sheet:last-child{break-after:auto}
+.sheet header,.sheet footer{display:flex;justify-content:space-between;align-items:baseline;position:absolute;left:19.2mm;right:19.2mm;color:#425f70;font:12px/1.5 "Helvetica Neue","PingFang SC","Noto Sans CJK SC",Arial,sans-serif;letter-spacing:.45px}
+.sheet header{top:10.6mm;padding-bottom:7.3px;border-bottom:.82px solid #97b7bd}
+.sheet footer{bottom:10.25mm;padding-top:7.3px;border-top:.8px solid #b6cdd0;font-size:11px}
+.sheet header b{letter-spacing:1.5px;color:#13344a;font-size:12.1px}
+.sheet header .marker{font-weight:670;color:#00685e;padding-left:.65em}
+.sheet footer b{font-size:12px;font-variant-numeric:tabular-nums;color:#00685e;font-weight:600}
+.sheet header span{max-width:66%;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.sheet main.article{position:absolute;inset:23mm 19.2mm 22mm;padding:0;font-size:15px;line-height:1.72;overflow:visible}
+.sheet main.article .tbl,.sheet main.article .eq{overflow:visible}
+.sheet main.article .eq{margin:.89em 0;padding:.23em 0}
+.sheet main.article .h1{font-size:1.43em;border-top:none;padding-top:0}
+.sheet main.article .h2{font-size:1.17em}
+.sheet main.article .h3{font-size:1.05em}
+.sheet main.article .head{margin:1em 0 .5em}
+.sheet main.article .docTitle{font-size:2.00em;margin-bottom:.4em;line-height:1.37}
+.sheet main.article .byline{font-size:.906em;letter-spacing:.04em}
+.sheet main.article a{text-decoration:none}
+.sheet main.article .tbl table{font-size:.9em;line-height:1.52}
+.sheet main.article .tbl td,.sheet main.article .tbl th{padding:.42em .5em}
+.sheet main.article>:first-child{margin-top:0}
+.sheet main.article>:last-child{margin-bottom:0}
+.sheet main.article:not(.Overview)>.statement{padding:.64em .9em}
+.sheet main.article .subtle{font-size:.9em}
+.sheet main.article.Overview .docTitle{margin-top:3mm;font-size:2.14em}
+.sheet main.article.Overview .h1{font-size:1.59em;margin-bottom:.7em}
+.sheet main.article.Overview>.byline{padding-bottom:.9em;border-bottom:1.5px solid #36817f}
+.sheet main.article.Overview .h2{margin-top:1.11em}
+.sheet main.article.Overview>:first-child{margin-top:0}
+
+.sheet main.article .docTitle,.sheet main.article .h1{text-wrap:balance}
+.sheet main.article.Overview .docTitle{font-size:1.86em;line-height:1.4}
+.sheet main.article.Overview .tbl th:last-child{min-width:7.05em}
+.sheet header a{text-decoration:none;color:inherit}
+.sheet footer .folio{display:inline-block;min-width:36px;margin-left:18px;padding-left:13px;text-align:right;border-left:1px solid #aac6c7;color:#183b4f;font-size:12.5px}
+
+
+.sheet main.article .roles{font-size:.83em;line-height:1.54}
+.sheet main.article .cite{white-space:normal}

@@ -1,0 +1,19 @@
+count corrections and common-group mixtures: 22770
+(15) site pairs: 1668 including forbidden ordered pairs: 204
+shared finite certificates: 3040
+(62)-(63) same-data entropy gap > 0.065 outside the Gibbs promise
+(35) loss upper < 0.058745, trial loss ≈ 0.0582045255
+(37) loss lower > 0.10116, certified gap > 0.0424
+(38)-(46) mask, cut and insertion bounds passed; 1024 scale exponents checked
+(53) count vectors: 55986 large-count cases: 40044
+(56) penalty signs: 11088
+(60) phase-transport sums: 48
+(66)-(69) finite rotation orbits: 990 conditional odds ratios: 3456
+(71) simultaneous rotation tests: 1287
+(76) interval prefixes: 4112 terminal intervals: 1957
+(77)-(84) Huber values: 1809 translated pairs: 16992
+(92)-(105) deletion products: 3600 dense cells: 15552 refinements: 3125 chain factors: 2500
+(107)-(108) proposal masks: 7040 densities: 3840 fixed-position moments: 1440 endpoint moments: 360 different retention probabilities: 788
+(118)-(131) rational kernels: 96 samples: 1536 nontrivial spectral cuts: 7 mixtures: 49 triangles: 99
+(135)-(148) signed couplings: 1200 positive: 981 negative: 174 common-label rotations: 1296
+All finite checks passed. No infinite-volume conclusion is inferred.

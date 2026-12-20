@@ -1,0 +1,11 @@
+K45 all overlap graphs up to five vertices: 1099 trees on complete graphs: 146
+K21 K28 K63 rational eigenvalue cases: 4510
+K22 exact cyclic energy configurations: 1028
+K50 finite weighted envelope comparisons: 961
+K58–K60 connected degree tests: 5115
+K76 connected leading partitions, order 1 : 2
+K76 connected leading partitions, order 2 : 8
+K76 connected leading partitions, order 3 : 48
+K76 connected leading partitions, order 4 : 384
+K75 partitions checked: 12644
+Only finite identities have been checked. No test establishes the uniform bounds.

@@ -1,0 +1,6 @@
+AZ2–7 Beta integrals, strict endpoint gap, monotonicity
+         w, z, mean = 0.75064466198930647 1.1742699089198823 0.25550871120599154
+AR10 tilt root 0.3710096482035516
+AZ14 exact Rudin–Shapiro polynomial shifts  4094
+AZ23 / III.4 rational margin estimates  7200, adaptive toy paths  30
+PASS  Scalar checks, 190-bit Arb and exact rationals only.

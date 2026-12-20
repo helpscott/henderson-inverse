@@ -1,0 +1,12 @@
+S17/S22: exact mass and one/two-point identities, cases 66
+S4/S20/S21: exact projection identity and 17 KL tests passed
+S24: periodic configurations and windows 10200 max error below 3e-14
+S59: triangle Fourier multiplier, 43 quadratures below 3e-13
+S33-S40: discrete arc tests 65528 tau 0.371009648, m 0.230650958
+S37: exact endpoint margins and S40 constants passed
+S63: cyclic boundary cases 2730
+S67: finite overlap error tests passed
+S71: hard rod contact coefficients 300 soft energies 108 exact mixture recovery tests 64
+S75/S83: 5 displacement tails and 1020 exact grid equalities
+S84: budget histories tested 70
+Only finite checks. No thermodynamic limit or theorem is certified by this run.

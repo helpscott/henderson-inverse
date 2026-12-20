@@ -1,0 +1,14 @@
+old result Fraction 2109
+old result float 2223
+primitive Fraction 10887
+primitive float 10773
+rounded primitives 1806
+verified exact results 4332
+T=5**39, x=3T/2, computed primitive minus T/2 = -109668387501/2
+pair ratio rational upper bound 5672600000/2992209539 = 1.89578969189 with target > 2
+triangle: 8189 exact allowed L1 and squared-L2 checks
+scalar norm defect inequalities: 4225
+finite localized perturbations: 3000 (exact chi-square, floating-point KL)
+mesh and weighted-denominator inequalities: 6765
+soft threshold inequalities: 13020
+Finite verification only. All assertions passed.

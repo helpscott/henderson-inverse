@@ -1,0 +1,10 @@
+Equation (8) is checked against all 32 configuration indicators per system.
+Exact identities (8), (9), score covariance, and one-point identity on 5 sites
+  seed=335, 32 configurations, E[Y^2]=9.037553170: PASS
+  seed=336, 32 configurations, E[Y^2]=9.516726270: PASS
+  seed=337, 32 configurations, E[Y^2]=8.269085972: PASS
+  seed=338, 32 configurations, E[Y^2]=10.449527706: PASS
+  seed=339, 32 configurations, E[Y^2]=3.384891629: PASS
+  seed=340, 32 configurations, E[Y^2]=7.348597317: PASS
+  seed=341, 32 configurations, E[Y^2]=8.848465968: PASS
+  seed=342, 32 configurations, E[Y^2]=17.114706100: PASS

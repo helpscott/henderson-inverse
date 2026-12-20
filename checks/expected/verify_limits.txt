@@ -1,0 +1,9 @@
+Y13 equality including 1+1-2 125
+Y15 Y45 zero-frequency bound 3400
+Y57 chain sum 125
+Y57 one-box conditional information 375
+Y59 Y69 entropy and log-ratio 640
+Y6 Gaussian-weighted convolution bounds 4375
+Y68 total correlation 125
+Y71 odds and forbidden displacements 30576
+All finite checks passed: 39741

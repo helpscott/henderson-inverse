@@ -1,0 +1,10 @@
+M34: 256 block paths, 15 nonzero cyclic displacements
+M51, M95: 3 laws matching the first three moments, 1 surviving the fourth-moment bound
+M54-M56: 1250 rational nearest-point and transport tests
+M68-M71: 1880 signed pointwise estimates up to degree 6 checked exactly
+M76: 13122 two-block configurations with shared and repeated cells
+M84-M87: 512 adaptive paths with nonidentical volumes
+M91-M93: 480 discrete heterogeneous threshold and quantile couplings
+M99: 330 rational coefficients for 10 order/threshold pairs through degree 32
+M134, M139: 9200 exact reports with sampled coordinates; observed chi-square orders 7 6 5 4 4 4 4
+M137: 384 rational squared-kernel bounds with zero masses and forbidden triples

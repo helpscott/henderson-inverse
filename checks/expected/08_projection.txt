@@ -1,0 +1,13 @@
+L 7 configs 29 basis pairs 9 drop projection/repeated sites/reflected convolution 9 9 9
+L 7 configs 29 basis pairs 9 drop projection/repeated sites/reflected convolution 9 9 9
+L 7 configs 29 basis pairs 9 drop projection/repeated sites/reflected convolution 9 9 9
+L 9 configs 76 basis pairs 16 drop projection/repeated sites/reflected convolution 16 16 16
+L 9 configs 76 basis pairs 16 drop projection/repeated sites/reflected convolution 16 16 16
+L 9 configs 76 basis pairs 16 drop projection/repeated sites/reflected convolution 16 16 16
+L 11 configs 199 basis pairs 25 drop projection/repeated sites/reflected convolution 25 25 25
+L 11 configs 199 basis pairs 25 drop projection/repeated sites/reflected convolution 25 25 25
+L 11 configs 199 basis pairs 25 drop projection/repeated sites/reflected convolution 25 25 25
+L 13 configs 521 basis pairs 36 drop projection/repeated sites/reflected convolution 36 36 36
+L 13 configs 521 basis pairs 36 drop projection/repeated sites/reflected convolution 36 36 36
+L 13 configs 521 basis pairs 36 drop projection/repeated sites/reflected convolution 36 36 36
+258 fixed-density identities and 12 pressure checks passed.

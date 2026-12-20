@@ -1,0 +1,6 @@
+all flag histories: 4096 update rounds: 16384 with eligible caps: 14336
+synthetic prefix tables: 159 caps: 110 successful rounds: 159
+last selected penalty and gap (synthetic only): 375299952170325/281474976710656 1/33554432
+weighted-cell inequalities: 1200
+ring and squared-norm contractions: 1215
+PASS. No infinite recurrence is inferred.

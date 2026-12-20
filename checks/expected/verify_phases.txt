@@ -1,0 +1,8 @@
+unchanged Bernoulli two-point entries: 465
+nested first-exit identities: 320
+conditional deficit identities: 16000
+signed matching checks: 110
+open chord margins: 42240
+independent reveal derivatives: 96
+independent redraw identities: 500
+finite checks passed

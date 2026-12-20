@@ -1,0 +1,12 @@
+exact pair integrals verified: 2500
+all nonempty bit strings of lengths 1 to 10: 2046
+component optima with repetitions: 18434
+independent component tables evaluated: 275
+bit strings and minimizing norms SHA-256: d6c27f1dc1c6e31e13f549a33e8eaa67933acd2f08c74d0f959c621e2152476b
+absolute bound for the random retention field: passed
+ordered block displacement identities: 1456
+finite spectral identity maximum roundoff: 7.105e-16
+independent jitter and Jensen examples: 340
+signed mass inequalities: 16807
+108 one-sided spectral examples, maximum roundoff: 7.147e-16
+PASS. Finite checks only. No thermodynamic or computability claim is proved by this run.

@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.pdf binary
+*.woff2 binary
+checks/R/grid.csv -text
+tools/library.js linguist-generated=true
+tools/*.pages.js linguist-generated=true
+tools/pages.js linguist-generated=true
+tools/katex/** linguist-vendored=true
+materials/anchors.tsv linguist-generated=true
+materials/pages.tsv linguist-generated=true
+checks/expected/** linguist-generated=true
+tools/katex/katex.js -whitespace

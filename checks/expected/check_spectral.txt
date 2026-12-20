@@ -1,0 +1,9 @@
+random frequency covariance, 83 displacements, 6 frequency pairs, 49 angles: 1.78e-14
+319 resonant covariance values, roundoff: 5.33e-15
+resonant vs independent third mixed moment: 0.25 0.0
+frequency transfer identity and one-sided bound: 36 roundoff: 1.11e-16
+continuous triangular window Fourier identities: 80 roundoff: 1.4e-14
+finite peak separation with zero and related frequencies: passed on 3 toy grids
+rational interval matrix tests: 2310 lifted coordinates: 7560 infeasible boxes: 462
+near but false integer relations verified: 60
+PASS. Finite checks only.

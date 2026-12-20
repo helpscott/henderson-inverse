@@ -1,0 +1,5 @@
+N 42 det [-0.2823632507 +/- 6.63e-11] E(X cos(3theta)) [-0.0310466740 +/- 2.56e-11]
+dR1/deta [-0.01254716 +/- 4.07e-9] dR2/deta [-0.0013275189 +/- 4.62e-11]
+N 65 det [-0.2823632507 +/- 6.62e-11] E(X cos(3theta)) [-0.0310466740 +/- 2.56e-11]
+dR1/deta [-0.01254716 +/- 4.07e-9] dR2/deta [-0.0013275189 +/- 4.62e-11]
+J=3, c_s=0. Non-vanishing confirmed by interval Taylor quadrature.

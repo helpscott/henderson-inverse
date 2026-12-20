@@ -1,0 +1,5 @@
+conditional KL pairs and MI decompositions: 1750 7
+rational inverse probability cases: 256
+truncated log-partition identities: 72
+pair-equivalent mixture checks: 9; positive entropy gap per site: 0.001390162409
+PASS. Finite illustrative laws only.

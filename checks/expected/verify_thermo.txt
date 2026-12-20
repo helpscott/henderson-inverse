@@ -1,0 +1,5 @@
+H38: 729 triples of edge offsets, 8 cross pairings, 27 covariance offsets
+H46: 80 polynomial inverse jets, 560 nonconstant coefficients, exact
+H47, H65, H68: 4096 rational identities each
+H104-H106: 3000 rational lower-bound, scaling and cutoff tests each
+H109-H117: 2048 finite paths, 43014 consistent answer keys, 115980 protected entries

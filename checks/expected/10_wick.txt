@@ -1,0 +1,6 @@
+p 2 coefficients 193/300 0 -2913512911/130977000000
+p 3 coefficients 0 8824127/3780000 0
+p 4 coefficients 0 0 103932030104227/5987520000000
+12 positive covariance matrices, 36 jets, 108 rational coefficients agree.
+Non-Gaussian symmetric negative control: fourth cumulant -2
+All finite Gaussian checks passed.

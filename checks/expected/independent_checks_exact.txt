@@ -1,0 +1,12 @@
+25: 4332 exact spline integrals, ratios 4,5,7; larger ratios test the identity only.
+28-29: exact subgradients including zero components on 8190 bit strings
+9: 70 two-dimensional independent jitter cases, max Jensen gap 1.61079667
+24e: 54300 wrapped pairs, 2D integer seam test at every shift
+38-48: resonant and independent moments 1/4 vs 0. 300 rational interval cases inc. 100 endpoint lifts. PSD partition obstruction checked.
+52: 141 small-budget rounds out of 19999 with a vanishing gap. Last 4: [19044, 19321, 19600, 19881]
+63: exact conditional variance 732355/104544
+64,66: 200 conditional laws and truncated partition tests, both signs of theta present
+71: symmetric three-point mixture offset 0.250, combined outer mass 0.66667, entropy gap 0.0013901624093519
+71: symmetric three-point mixture offset 0.300, combined outer mass 0.50000, entropy gap 0.0034568366195374
+71: symmetric three-point mixture offset 0.370, combined outer mass 0.80000, entropy gap 0.0066568745308421
+PASS. Finite examples only.

@@ -1,0 +1,79 @@
+[
+  {
+    "en": "Existence and attainment of the maximum-entropy bound in the inverse Henderson problem",
+    "summary": "Can prescribed pair statistics arise from an admissible pair potential? We propose an existence criterion at fixed temperature and chemical potential. A hard-rod construction separates uniqueness of the entropy maximizer from attainment by a pair potential. It also illustrates how realizability can fail under local uniform limits.",
+    "note": "先区分熵上确界取到、对偶间隙为零和允许势取到。硬杆例须对所有允许场和势排除实现。",
+    "deps": "EN VB PC ME",
+    "refs": [
+      1,
+      2,
+      3
+    ],
+    "terms": "pair-potential representability, maximum entropy, Gibbs variational principle, hard rods",
+    "ex": "I.3"
+  },
+  {
+    "en": "Constructive inversion from binned pair data and the minimum number of nested limits",
+    "summary": "With a promise of existence, the proposed recovery scheme uses two nested limits. A one-dimensional example rules out a single limit for the global target in the stated model. Without the promise, deciding existence and recovering a solution on positive inputs requires three limits in each fixed dimension. These counts concern limits and give no runtime bound.",
+    "note": "单层下界针对一维及涵盖一维的统一任务。未承诺有解时的判定下界另有构造，独立于第三篇的长程估计。",
+    "deps": "Vol1 EN VB PC",
+    "refs": [
+      2,
+      3
+    ],
+    "terms": "inverse problems, binned pair correlations, nested limits, computability",
+    "ex": "II.1"
+  },
+  {
+    "en": "Local pair data and the obstruction to single-sequence global recovery for hard rods",
+    "summary": "Consider one-dimensional equilibrium hard rods with a continuous exterior interaction and an unknown field. The proposed lower bound allows adaptive queries on every finite window. For each proposed universal rule, the construction seeks one fixed input and one admissible record on which estimates repeatedly fail to recover the global potential in the integral norm.",
+    "note": "重点核对同一真实输入和同一份合法回答能否贯穿无穷多轮。长程估计、响应校正和两侧延续须连读。",
+    "deps": "Vol1 Vol2 VB PC AR K AK AD AZ",
+    "refs": [
+      2,
+      3,
+      5
+    ],
+    "terms": "local observation, hard rods, long-range interactions, single-sequence recovery",
+    "ex": "III.1"
+  },
+  {
+    "en": "Thermodynamic information and global recovery of pair interactions",
+    "summary": "For realizable inputs with local function data, the proposed reconstruction uses converging, eventually valid lower bounds on negative specific relative entropy. The classification of linear thermodynamic readings concerns a task uniform over densities. Its necessity direction requires additional arguments on two competing profiles and nondegeneracy.",
+    "note": "分类下界针对覆盖所有密度的任务。引理 H4 仅用第一项。第二项的秩条件和固定三元组加强均未作为本版结论。",
+    "deps": "Vol2 Vol3 SR H HR EN VB PC AR K AK AD AZ",
+    "refs": [
+      2,
+      3,
+      5
+    ],
+    "terms": "thermodynamic observables, specific entropy, pair potentials, global reconstruction",
+    "ex": "IV.1"
+  },
+  {
+    "en": "Global stability, finite observation windows and optimal error rates",
+    "summary": "We compare weighted error estimates with an instability construction for equilibrium pair data. At fixed density and field, weak interactions at large distances may leave a large integral error in the potential. Separate low-density results address optimal error powers under common moment bounds, including when a prescribed observation window is matched exactly.",
+    "note": "同场的全距离不稳定性与带矩界的低密度最优误差使用不同条件。有限窗口反例可随窗口改变，对照第 9 节的谱分析。",
+    "deps": "Vol2 Vol6 VB PC AR SR",
+    "refs": [
+      3,
+      5,
+      6
+    ],
+    "terms": "stability, inverse Henderson problem, finite windows, weighted norms",
+    "ex": "V.2"
+  },
+  {
+    "en": "Low-density inversion and iterative Boltzmann inversion at fixed density",
+    "summary": "For a class of Boltzmann factors with common short-range and tail bounds, we study exact iterative Boltzmann inversion from the potential of mean force. The proposed geometric convergence result assumes sufficiently low density and adjusts activity at each step to keep density fixed. Finite-sample forward errors require separate control.",
+    "note": "几何收敛依赖规定起点、充分低的密度、共同类界与逐轮重调活度。还须复核零因子附近的对数变换。",
+    "deps": "Vol1 Vol2 EN VB PC SR",
+    "refs": [
+      7,
+      8,
+      9
+    ],
+    "terms": "iterative Boltzmann inversion, fixed density, cavity function, low-density expansion",
+    "ex": "VI.2"
+  }
+]

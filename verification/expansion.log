@@ -1,0 +1,7 @@
+AK10 alternating connected sums vs tree counts   1099 labelled graphs
+AK14 connected Wick cancellation   115 degree lists, 2851 partitions
+AK9  two square-zero labels / independent two-copy covariance   18 tilts
+AK13 same-weight envelope convolution   4840 signed cases
+AK16 degree feasibility   4864 cases, two-group leading triples = [(0, 0, 1)]
+K65  exact polynomial derivative reconstructions   180
+PASS  Exact finite checks only.

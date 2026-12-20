@@ -1,0 +1,11 @@
+O34/O41/O42/O44 exact tangent and height systems: 512
+nonzero residuals if one term removed (C4,5AC3,b1,quartic): [512, 512, 512, 512]
+O13/O31/O33/O37 independent cancellations and determinants: 420
+O53 symmetric third jets and entropy Hessian: 126
+O57/O58 nullspace, 9-copy estimate, preserved rank: 48
+O67/O72/O73/O74 full Schur/determinant and pairing: 60
+O4/O38/O100 rescaling and exact reading ranks: 4374
+Exact finite algebra OK. No thermodynamic limit tested.
+O5, J=3: -.031047 < E X cos(3 theta) < -.031046
+O5, J=3: -.012548 < dR1/deta < -.012547
+O5, J=3: -.001328 < dR2/deta < -.001327

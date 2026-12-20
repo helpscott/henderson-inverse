@@ -1,0 +1,6 @@
+All 625 grid profiles generated at field 1; field not supplied to inverse.
+Renewal parameter range: [0.874102, 1.195022]
+free lambda=0.000: exact pair+field 0/625, pair 1, field 0; pair L1 mean 0.734200, field MAE 0.552800, min gap 6.165E-7
+free lambda=0.001: exact pair+field 0/625, pair 1, field 0; pair L1 mean 0.724400, field MAE 0.551200, min gap 6.271E-7
+periodic lambda=0.000: exact pair+field 625/625, pair 625, field 625; pair L1 mean 0.000000, field MAE 0.000000, min gap 8.159E-4
+periodic lambda=0.001: exact pair+field 600/625, pair 600, field 625; pair L1 mean 0.005000, field MAE 0.000000, min gap 3.662E-7

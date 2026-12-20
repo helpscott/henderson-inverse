@@ -1,0 +1,23 @@
+m = 1 cycle (connected,total) = (1, 1) ; path = (2, 3)
+m = 2 cycle (connected,total) = (2, 3) ; path = (8, 15)
+m = 3 cycle (connected,total) = (8, 15) ; path = (48, 105)
+m = 4 cycle (connected,total) = (48, 105) ; path = (384, 945)
+m = 5 cycle (connected,total) = (384, 945) ; path = (3840, 10395)
+m = 6 cycle (connected,total) = (3840, 10395) ; path = (46080, 135135)
+m = 7 cycle (connected,total) = (46080, 135135) ; path = not enumerated
+g = 1 L =    96 logZ - bulk - D = [-7.854243694521e-5 +/- 1.21e-18] ; susceptibility - prediction = [-0.0003682105045176 +/- 3.98e-17]
+g = 1 L =   384 logZ - bulk - D = [-1.967729522907e-5 +/- 1.82e-19] ; susceptibility - prediction = [-9.236017787733e-5 +/- 3.49e-18]
+g = 1 L =  1536 logZ - bulk - D = [-4.921938106435e-6 +/- 3.05e-19] ; susceptibility - prediction = [-2.310935873547e-5 +/- 4.55e-18]
+g = 1 L =  6144 logZ - bulk - D = [-1.230648059957e-6 +/- 5.90e-21] ; susceptibility - prediction = [-5.778548270768e-6 +/- 3.45e-19]
+g = 1 L = 24576 logZ - bulk - D = [-3.076722380063e-7 +/- 1.74e-20] ; susceptibility - prediction = [-1.444712626968e-6 +/- 2.22e-19]
+g = 4 L =    96 logZ - bulk - D = [-0.005257459734713 +/- 2.78e-16] ; susceptibility - prediction = [-0.01245175013486 +/- 3.91e-15]
+g = 4 L =   384 logZ - bulk - D = [-0.001360689764232 +/- 6.56e-17] ; susceptibility - prediction = [-0.003307925541588 +/- 3.68e-16]
+g = 4 L =  1536 logZ - bulk - D = [-0.0003432910628919 +/- 3.14e-17] ; susceptibility - prediction = [-0.0008405605963806 +/- 1.84e-17]
+g = 4 L =  6144 logZ - bulk - D = [-8.602154254002e-5 +/- 4.12e-18] ; susceptibility - prediction = [-0.0002110137790774 +/- 4.65e-17]
+g = 4 L = 24576 logZ - bulk - D = [-2.151787117352e-5 +/- 3.92e-18] ; susceptibility - prediction = [-5.280845047278e-5 +/- 5.44e-19]
+g = 6 L =    96 logZ - bulk - D = [-0.09933167490719 +/- 4.68e-15] ; susceptibility - prediction = [-0.4169057089533 +/- 4.24e-14]
+g = 6 L =   384 logZ - bulk - D = [-0.03438057550385 +/- 4.98e-15] ; susceptibility - prediction = [-0.1764876381730 +/- 4.07e-14]
+g = 6 L =  1536 logZ - bulk - D = [-0.009834134968348 +/- 2.56e-16] ; susceptibility - prediction = [-0.05604406618496 +/- 4.27e-15]
+g = 6 L =  6144 logZ - bulk - D = [-0.002564678618336 +/- 1.69e-16] ; susceptibility - prediction = [-0.01517098180416 +/- 1.21e-15]
+g = 6 L = 24576 logZ - bulk - D = [-0.0006485179366656 +/- 2.54e-17] ; susceptibility - prediction = [-0.003876917778443 +/- 2.12e-17]
+All finite coupling checks passed.

@@ -1,0 +1,5 @@
+V.6 exact area, absolute area and square 124
+SR3-4 nested paths, exact distances 2892
+VI.25-26 pressure cases 130 pinned pair tests 900 bridge deletions detected 887
+V.24 marked equations 192 wrong inserted/set terms detected 179
+PASS  Finite algebra only. No thermodynamic or low-density uniform estimates tested.

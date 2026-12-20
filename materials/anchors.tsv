@@ -1,0 +1,698 @@
+id	label	kind	file	line	anchor
+Guide	从二体统计到成对相互作用	title	materials/Guide.md	1	#Guide/L1
+Guide	1　结论先读	h2	materials/Guide.md	7	#Guide/L7
+Guide	2　最大熵究竟决定了什么	h2	materials/Guide.md	19	#Guide/L19
+Guide	3　三种数据和一个目标	h2	materials/Guide.md	44	#Guide/L44
+Guide	4　区分三个容易混淆的结论	h2	materials/Guide.md	64	#Guide/L64
+Guide	5　从哪里开始核对	h2	materials/Guide.md	72	#Guide/L72
+Vol1	一般存在性与最大熵的取等条件	title	papers/01.md	1	#Vol1/L1
+Vol1	摘要	h2	papers/01.md	9	#Vol1/L9
+Vol1	1　什么算作实现	h2	papers/01.md	13	#Vol1/L13
+Vol1	eq-I.1	eq	papers/01.md	17	#Vol1/L17
+Vol1	eq-I.2	eq	papers/01.md	32	#Vol1/L32
+Vol1	2　从数据给出一个数	h2	papers/01.md	43	#Vol1/L43
+Vol1	eq-I.3	eq	papers/01.md	57	#Vol1/L57
+Vol1	eq-I.4	eq	papers/01.md	72	#Vol1/L72
+Vol1	eq-I.5	eq	papers/01.md	90	#Vol1/L90
+Vol1	3　主定理	h2	papers/01.md	102	#Vol1/L102
+Vol1	th-I.1	p	papers/01.md	104	#Vol1/L104
+Vol1	th-I.2	p	papers/01.md	106	#Vol1/L106
+Vol1	eq-I.6	eq	papers/01.md	108	#Vol1/L108
+Vol1	4　定理 I.1 的证明与尾量的含义	h2	papers/01.md	117	#Vol1/L117
+Vol1	eq-I.7	eq	papers/01.md	123	#Vol1/L123
+Vol1	eq-I.8	eq	papers/01.md	133	#Vol1/L133
+Vol1	eq-I.9	eq	papers/01.md	146	#Vol1/L146
+Vol1	5　严格递减版本	h2	papers/01.md	155	#Vol1/L155
+Vol1	eq-I.10	eq	papers/01.md	159	#Vol1/L159
+Vol1	6　熵唯一仍无物理对偶参数	h2	papers/01.md	167	#Vol1/L167
+Vol1	th-I.3	p	papers/01.md	169	#Vol1/L169
+Vol1	th-I.4	p	papers/01.md	181	#Vol1/L181
+Vol1	eq-I.11	eq	papers/01.md	183	#Vol1/L183
+Vol1	eq-I.12	eq	papers/01.md	191	#Vol1/L191
+Vol1	th-I.5	p	papers/01.md	203	#Vol1/L203
+Vol2	分箱数据的构造性反演与最少极限层数	title	papers/02.md	1	#Vol2/L1
+Vol2	摘要	h2	papers/02.md	9	#Vol2/L9
+Vol2	1　一次能读到什么	h2	papers/02.md	13	#Vol2/L13
+Vol2	eq-II.1	eq	papers/02.md	17	#Vol2/L17
+Vol2	eq-II.2	eq	papers/02.md	26	#Vol2/L26
+Vol2	th-II.1	p	papers/02.md	35	#Vol2/L35
+Vol2	th-II.2	p	papers/02.md	37	#Vol2/L37
+Vol2	2　候选表和读出量	h2	papers/02.md	41	#Vol2/L41
+Vol2	eq-II.3	eq	papers/02.md	45	#Vol2/L45
+Vol2	3　为何只靠分箱就能读出乘积	h2	papers/02.md	54	#Vol2/L54
+Vol2	eq-II.4	eq	papers/02.md	60	#Vol2/L60
+Vol2	eq-II.5	eq	papers/02.md	71	#Vol2/L71
+Vol2	eq-II.6	eq	papers/02.md	83	#Vol2/L83
+Vol2	eq-II.7	eq	papers/02.md	102	#Vol2/L102
+Vol2	4　四项检验	h2	papers/02.md	110	#Vol2/L110
+Vol2	eq-II.8	eq	papers/02.md	121	#Vol2/L121
+Vol2	eq-II.9	eq	papers/02.md	133	#Vol2/L133
+Vol2	eq-II.10	eq	papers/02.md	144	#Vol2/L144
+Vol2	5　三层判定，上界的量词核对	h2	papers/02.md	153	#Vol2/L153
+Vol2	eq-II.11	eq	papers/02.md	159	#Vol2/L159
+Vol2	eq-II.12	eq	papers/02.md	170	#Vol2/L170
+Vol2	eq-II.13	eq	papers/02.md	181	#Vol2/L181
+Vol2	6　既判定又恢复	h2	papers/02.md	191	#Vol2/L191
+Vol2	eq-II.14	eq	papers/02.md	195	#Vol2/L195
+Vol2	eq-II.15	eq	papers/02.md	206	#Vol2/L206
+Vol2	eq-II.16	eq	papers/02.md	215	#Vol2/L215
+Vol2	7　有解时一层不够	h2	papers/02.md	222	#Vol2/L222
+Vol2	eq-II.17	eq	papers/02.md	226	#Vol2/L226
+Vol2	eq-II.18	eq	papers/02.md	237	#Vol2/L237
+Vol2	eq-II.19	eq	papers/02.md	247	#Vol2/L247
+Vol2	8　未承诺时两层不够	h2	papers/02.md	259	#Vol2/L259
+Vol2	eq-II.20	eq	papers/02.md	263	#Vol2/L263
+Vol2	eq-II.21	eq	papers/02.md	273	#Vol2/L273
+Vol2	eq-II.22	eq	papers/02.md	284	#Vol2/L284
+Vol2	eq-II.23	eq	papers/02.md	297	#Vol2/L297
+Vol2	eq-II.24	eq	papers/02.md	316	#Vol2/L316
+Vol2	9　严格递减约定也只需三层	h2	papers/02.md	326	#Vol2/L326
+Vol2	eq-II.25	eq	papers/02.md	332	#Vol2/L332
+Vol2	eq-II.26	eq	papers/02.md	351	#Vol2/L351
+Vol2	eq-II.27	eq	papers/02.md	362	#Vol2/L362
+Vol2	eq-II.28	eq	papers/02.md	377	#Vol2/L377
+Vol2	eq-II.29	eq	papers/02.md	387	#Vol2/L387
+Vol2	10　结果边界	h2	papers/02.md	394	#Vol2/L394
+Vol3	普通硬核下，局部二体观测仍不足以整列恢复全局势	title	papers/03.md	1	#Vol3/L1
+Vol3	摘要	h2	papers/03.md	9	#Vol3/L9
+Vol3	1　定理与可观测量	h2	papers/03.md	13	#Vol3/L13
+Vol3	eq-III.1	eq	papers/03.md	17	#Vol3/L17
+Vol3	th-III.1	p	papers/03.md	25	#Vol3/L25
+Vol3	eq-III.2	eq	papers/03.md	27	#Vol3/L27
+Vol3	eq-III.3	eq	papers/03.md	36	#Vol3/L36
+Vol3	2　证明需要哪一种物理构造	h2	papers/03.md	46	#Vol3/L46
+Vol3	th-III.2	p	papers/03.md	50	#Vol3/L50
+Vol3	3　从任意算法到同一份失败输入	h2	papers/03.md	58	#Vol3/L58
+Vol3	eq-III.4	eq	papers/03.md	66	#Vol3/L66
+Vol3	th-III.3	p	papers/03.md	73	#Vol3/L73
+Vol3	4　引理 III.2 的长程部分	h2	papers/03.md	75	#Vol3/L75
+Vol3	eq-III.5	eq	papers/03.md	79	#Vol3/L79
+Vol3	eq-III.6	eq	papers/03.md	93	#Vol3/L93
+Vol3	eq-III.7	eq	papers/03.md	103	#Vol3/L103
+Vol3	5　如何造出足够大的总量差	h2	papers/03.md	110	#Vol3/L110
+Vol3	eq-III.8	eq	papers/03.md	121	#Vol3/L121
+Vol3	eq-III.9	eq	papers/03.md	133	#Vol3/L133
+Vol3	6　为什么总能继续	h2	papers/03.md	143	#Vol3/L143
+Vol3	eq-III.10	eq	papers/03.md	147	#Vol3/L147
+Vol3	7　结论的范围	h2	papers/03.md	158	#Vol3/L158
+Vol4	热力学读数与全局可恢复性	title	papers/04.md	1	#Vol4/L1
+Vol4	摘要	h2	papers/04.md	9	#Vol4/L9
+Vol4	1　熵的方向	h2	papers/04.md	13	#Vol4/L13
+Vol4	eq-IV.1	eq	papers/04.md	17	#Vol4/L17
+Vol4	th-IV.1	p	papers/04.md	27	#Vol4/L27
+Vol4	eq-IV.2	eq	papers/04.md	29	#Vol4/L29
+Vol4	th-IV.2	p	papers/04.md	39	#Vol4/L39
+Vol4	eq-IV.3	eq	papers/04.md	41	#Vol4/L41
+Vol4	2　如何用下界，为什么上界不够	h2	papers/04.md	50	#Vol4/L50
+Vol4	eq-IV.4	eq	papers/04.md	54	#Vol4/L54
+Vol4	eq-IV.5	eq	papers/04.md	65	#Vol4/L65
+Vol4	3　从全距离表示获得足够好的试探	h2	papers/04.md	72	#Vol4/L72
+Vol4	eq-IV.6	eq	papers/04.md	80	#Vol4/L80
+Vol4	eq-IV.7	eq	papers/04.md	90	#Vol4/L90
+Vol4	eq-IV.8	eq	papers/04.md	99	#Vol4/L99
+Vol4	eq-IV.9	eq	papers/04.md	107	#Vol4/L107
+Vol4	eq-IV.10	eq	papers/04.md	116	#Vol4/L116
+Vol4	eq-IV.11	eq	papers/04.md	129	#Vol4/L129
+Vol4	4　搜索为何会停机	h2	papers/04.md	138	#Vol4/L138
+Vol4	eq-IV.12	eq	papers/04.md	142	#Vol4/L142
+Vol4	eq-IV.13	eq	papers/04.md	149	#Vol4/L149
+Vol4	5　额外线性读数的下界为什么需要新构造	h2	papers/04.md	164	#Vol4/L164
+Vol4	eq-IV.14	eq	papers/04.md	172	#Vol4/L172
+Vol4	eq-IV.15	eq	papers/04.md	183	#Vol4/L183
+Vol4	eq-IV.16	eq	papers/04.md	194	#Vol4/L194
+Vol4	eq-IV.17	eq	papers/04.md	201	#Vol4/L201
+Vol4	eq-IV.18	eq	papers/04.md	216	#Vol4/L216
+Vol4	eq-IV.19	eq	papers/04.md	224	#Vol4/L224
+Vol4	eq-IV.20	eq	papers/04.md	236	#Vol4/L236
+Vol4	6　给实验记录选择观测量时	h2	papers/04.md	256	#Vol4/L256
+Vol5	全距离稳定性、有限窗口与最优误差阶	title	papers/05.md	1	#Vol5/L1
+Vol5	摘要	h2	papers/05.md	9	#Vol5/L9
+Vol5	1　一般势类的正面结果	h2	papers/05.md	13	#Vol5/L13
+Vol5	eq-V.1	eq	papers/05.md	17	#Vol5/L17
+Vol5	th-V.1	p	papers/05.md	24	#Vol5/L24
+Vol5	eq-V.2	eq	papers/05.md	26	#Vol5/L26
+Vol5	2　证明与一次权重	h2	papers/05.md	39	#Vol5/L39
+Vol5	eq-V.3	eq	papers/05.md	43	#Vol5/L43
+Vol5	eq-V.4	eq	papers/05.md	52	#Vol5/L52
+Vol5	eq-V.5	eq	papers/05.md	69	#Vol5/L69
+Vol5	3　在真实平衡律之间消失的信号	h2	papers/05.md	79	#Vol5/L79
+Vol5	th-V.2	p	papers/05.md	81	#Vol5/L81
+Vol5	eq-V.6	eq	papers/05.md	83	#Vol5/L83
+Vol5	eq-V.7	eq	papers/05.md	111	#Vol5/L111
+Vol5	eq-V.8	eq	papers/05.md	120	#Vol5/L120
+Vol5	eq-V.9	eq	papers/05.md	130	#Vol5/L130
+Vol5	eq-V.10	eq	papers/05.md	151	#Vol5/L151
+Vol5	4　低密度时的最优统一误差	h2	papers/05.md	158	#Vol5/L158
+Vol5	eq-V.11	eq	papers/05.md	162	#Vol5/L162
+Vol5	th-V.3	p	papers/05.md	170	#Vol5/L170
+Vol5	eq-V.12	eq	papers/05.md	172	#Vol5/L172
+Vol5	eq-V.13	eq	papers/05.md	202	#Vol5/L202
+Vol5	eq-V.14	eq	papers/05.md	214	#Vol5/L214
+Vol5	5　窗口和三个标量的共同线性化	h2	papers/05.md	221	#Vol5/L221
+Vol5	eq-V.15	eq	papers/05.md	225	#Vol5/L225
+Vol5	eq-V.16	eq	papers/05.md	233	#Vol5/L233
+Vol5	eq-V.17	eq	papers/05.md	242	#Vol5/L242
+Vol5	eq-V.18	eq	papers/05.md	261	#Vol5/L261
+Vol5	eq-V.19	eq	papers/05.md	272	#Vol5/L272
+Vol5	eq-V.20	eq	papers/05.md	283	#Vol5/L283
+Vol5	eq-V.21	eq	papers/05.md	293	#Vol5/L293
+Vol5	eq-V.22	eq	papers/05.md	305	#Vol5/L305
+Vol5	6　宽而低的扰动只产生同高度的统计误差	h2	papers/05.md	313	#Vol5/L313
+Vol5	eq-V.23	eq	papers/05.md	329	#Vol5/L329
+Vol5	eq-V.24	eq	papers/05.md	353	#Vol5/L353
+Vol5	eq-V.25	eq	papers/05.md	377	#Vol5/L377
+Vol5	eq-V.26	eq	papers/05.md	392	#Vol5/L392
+Vol5	7　分箱上精确配对与强极限	h2	papers/05.md	399	#Vol5/L399
+Vol5	eq-V.27	eq	papers/05.md	403	#Vol5/L403
+Vol5	eq-V.28	eq	papers/05.md	411	#Vol5/L411
+Vol5	eq-V.29	eq	papers/05.md	420	#Vol5/L420
+Vol5	eq-V.30	eq	papers/05.md	432	#Vol5/L432
+Vol5	8　与整列恢复的关系	h2	papers/05.md	460	#Vol5/L460
+Vol5	9　与短距离扰动型不稳定性的区别	h2	papers/05.md	466	#Vol5/L466
+Vol6	固定密度下的低密度反演与迭代玻尔兹曼反演	title	papers/06.md	1	#Vol6/L1
+Vol6	摘要	h2	papers/06.md	9	#Vol6/L9
+Vol6	1　定理	h2	papers/06.md	13	#Vol6/L13
+Vol6	eq-VI.1	eq	papers/06.md	17	#Vol6/L17
+Vol6	th-VI.1	p	papers/06.md	25	#Vol6/L25
+Vol6	eq-VI.2	eq	papers/06.md	27	#Vol6/L27
+Vol6	eq-VI.3	eq	papers/06.md	38	#Vol6/L38
+Vol6	th-VI.2	p	papers/06.md	44	#Vol6/L44
+Vol6	eq-VI.4	eq	papers/06.md	46	#Vol6/L46
+Vol6	eq-VI.5	eq	papers/06.md	54	#Vol6/L54
+Vol6	2　从共同排斥到各阶点密度	h2	papers/06.md	64	#Vol6/L64
+Vol6	eq-VI.6	eq	papers/06.md	68	#Vol6/L68
+Vol6	eq-VI.7	eq	papers/06.md	77	#Vol6/L77
+Vol6	eq-VI.8	eq	papers/06.md	87	#Vol6/L87
+Vol6	eq-VI.9	eq	papers/06.md	110	#Vol6/L110
+Vol6	3　真实平衡律、活度和空腔	h2	papers/06.md	118	#Vol6/L118
+Vol6	eq-VI.10	eq	papers/06.md	122	#Vol6/L122
+Vol6	eq-VI.11	eq	papers/06.md	150	#Vol6/L150
+Vol6	eq-VI.12	eq	papers/06.md	161	#Vol6/L161
+Vol6	4　一点增量与固定密度消项	h2	papers/06.md	168	#Vol6/L168
+Vol6	eq-VI.13	eq	papers/06.md	179	#Vol6/L179
+Vol6	eq-VI.14	eq	papers/06.md	195	#Vol6/L195
+Vol6	eq-VI.15	eq	papers/06.md	205	#Vol6/L205
+Vol6	eq-VI.16	eq	papers/06.md	222	#Vol6/L222
+Vol6	eq-VI.17	eq	papers/06.md	239	#Vol6/L239
+Vol6	5　迭代、误差与物理分界	h2	papers/06.md	247	#Vol6/L247
+Vol6	eq-VI.18	eq	papers/06.md	251	#Vol6/L251
+Vol6	eq-VI.19	eq	papers/06.md	263	#Vol6/L263
+Vol6	eq-VI.20	eq	papers/06.md	279	#Vol6/L279
+Vol6	6　只用二体曲线的密度级数	h2	papers/06.md	287	#Vol6/L287
+Vol6	eq-VI.21	eq	papers/06.md	298	#Vol6/L298
+Vol6	eq-VI.22	eq	papers/06.md	309	#Vol6/L309
+Vol6	7　递推与可复算的前两阶	h2	papers/06.md	321	#Vol6/L321
+Vol6	eq-VI.23	eq	papers/06.md	325	#Vol6/L325
+Vol6	eq-VI.24	eq	papers/06.md	333	#Vol6/L333
+Vol6	eq-VI.25	eq	papers/06.md	346	#Vol6/L346
+Vol6	eq-VI.26	eq	papers/06.md	355	#Vol6/L355
+Vol6	8　只有有限分箱时	h2	papers/06.md	365	#Vol6/L365
+Vol6	eq-VI.27	eq	papers/06.md	369	#Vol6/L369
+Vol6	eq-VI.28	eq	papers/06.md	377	#Vol6/L377
+Vol6	9　推论范围	h2	papers/06.md	399	#Vol6/L399
+EN	一般最大熵等式的独立推导	title	proofs/EN.md	1	#EN/L1
+EN	1　对象与结论	h2	proofs/EN.md	9	#EN/L9
+EN	eq-EN1	eq	proofs/EN.md	13	#EN/L13
+EN	eq-EN2	eq	proofs/EN.md	23	#EN/L23
+EN	th-EN	p	proofs/EN.md	30	#EN/L30
+EN	eq-EN3	eq	proofs/EN.md	32	#EN/L32
+EN	2　压力和约束的公共估计	h2	proofs/EN.md	41	#EN/L41
+EN	eq-EN4	eq	proofs/EN.md	45	#EN/L45
+EN	3　用熵和近对能量封闭统计约束	h2	proofs/EN.md	67	#EN/L67
+EN	th-EN1	p	proofs/EN.md	71	#EN/L71
+EN	th-EN2	p	proofs/EN.md	83	#EN/L83
+EN	eq-EN5	eq	proofs/EN.md	85	#EN/L85
+EN	4　严格分离给出对偶等式	h2	proofs/EN.md	99	#EN/L99
+EN	eq-EN6	eq	proofs/EN.md	103	#EN/L103
+EN	eq-EN7	eq	proofs/EN.md	112	#EN/L112
+EN	6　有限表的上界	h2	proofs/EN.md	129	#EN/L129
+EN	eq-EN8	eq	proofs/EN.md	133	#EN/L133
+EN	7　逐个表的修复	h2	proofs/EN.md	142	#EN/L142
+EN	eq-EN9	eq	proofs/EN.md	146	#EN/L146
+EN	eq-EN10	eq	proofs/EN.md	156	#EN/L156
+EN	eq-EN11	eq	proofs/EN.md	175	#EN/L175
+EN	eq-EN12	eq	proofs/EN.md	184	#EN/L184
+VB	变分取等、条件分布与唯一性	title	proofs/VB.md	1	#VB/L1
+VB	1　共同势类和结论	h2	proofs/VB.md	9	#VB/L9
+VB	th-VB	p	proofs/VB.md	20	#VB/L20
+VB	eq-VB1	eq	proofs/VB.md	22	#VB/L22
+VB	2　插点界与正向取等	h2	proofs/VB.md	33	#VB/L33
+VB	eq-VB2	eq	proofs/VB.md	43	#VB/L43
+VB	eq-VB3	eq	proofs/VB.md	52	#VB/L52
+VB	eq-VB4	eq	proofs/VB.md	68	#VB/L68
+VB	3　反向取等的稀疏分块	h2	proofs/VB.md	77	#VB/L77
+VB	eq-VB5	eq	proofs/VB.md	89	#VB/L89
+VB	eq-VB6	eq	proofs/VB.md	105	#VB/L105
+VB	4　把最大熵与可实现性接起来	h2	proofs/VB.md	121	#VB/L121
+VB	eq-VB7	eq	proofs/VB.md	125	#VB/L125
+PC	联合改变场与成对势时的加权曲率	title	proofs/PC.md	1	#PC/L1
+PC	1　陈述与适用范围	h2	proofs/PC.md	9	#PC/L9
+PC	eq-PC1	eq	proofs/PC.md	13	#PC/L13
+PC	eq-PC2	eq	proofs/PC.md	22	#PC/L22
+PC	2　两次插入	h2	proofs/PC.md	32	#PC/L32
+PC	eq-PC3	eq	proofs/PC.md	43	#PC/L43
+PC	eq-PC4	eq	proofs/PC.md	51	#PC/L51
+PC	eq-PC5	eq	proofs/PC.md	60	#PC/L60
+PC	3　压力及固定密度响应	h2	proofs/PC.md	95	#PC/L95
+PC	eq-PC6	eq	proofs/PC.md	99	#PC/L99
+PC	eq-PC7	eq	proofs/PC.md	109	#PC/L109
+ME	最大熵律唯一而成对势不存在	title	proofs/ME.md	1	#ME/L1
+ME	1　结论和约定	h2	proofs/ME.md	9	#ME/L9
+ME	eq-ME1	eq	proofs/ME.md	15	#ME/L15
+ME	th-ME	p	proofs/ME.md	25	#ME/L25
+ME	eq-ME2	eq	proofs/ME.md	27	#ME/L27
+ME	eq-ME3	eq	proofs/ME.md	34	#ME/L34
+ME	eq-ME4	eq	proofs/ME.md	46	#ME/L46
+ME	2　纯硬杆的固定密度等号条件	h2	proofs/ME.md	58	#ME/L58
+ME	eq-ME5	eq	proofs/ME.md	62	#ME/L62
+ME	eq-ME6	eq	proofs/ME.md	74	#ME/L74
+ME	eq-ME7	eq	proofs/ME.md	82	#ME/L82
+ME	3　两峰与密度矩	h2	proofs/ME.md	92	#ME/L92
+ME	eq-ME8	eq	proofs/ME.md	96	#ME/L96
+ME	eq-ME9	eq	proofs/ME.md	115	#ME/L115
+ME	4　唯一最大熵律	h2	proofs/ME.md	123	#ME/L123
+ME	eq-ME10	eq	proofs/ME.md	127	#ME/L127
+ME	eq-ME11	eq	proofs/ME.md	135	#ME/L135
+ME	th-ME-A	p	proofs/ME.md	145	#ME/L145
+ME	eq-ME12	eq	proofs/ME.md	149	#ME/L149
+ME	5　原始与对偶的最优值相等	h2	proofs/ME.md	163	#ME/L163
+ME	eq-ME13	eq	proofs/ME.md	177	#ME/L177
+ME	eq-ME14	eq	proofs/ME.md	184	#ME/L184
+ME	eq-ME15	eq	proofs/ME.md	198	#ME/L198
+ME	6　下确界取不到	h2	proofs/ME.md	205	#ME/L205
+ME	eq-ME16	eq	proofs/ME.md	209	#ME/L209
+ME	6.1　排除所有同统计的 Gibbs 实现	h3	proofs/ME.md	222	#ME/L222
+ME	7　可实现数据的极限	h2	proofs/ME.md	238	#ME/L238
+ME	7.1　保持平均密度恰好不变	h3	proofs/ME.md	242	#ME/L242
+ME	7.2　长程能量与取等	h3	proofs/ME.md	252	#ME/L252
+ME	eq-ME17	eq	proofs/ME.md	256	#ME/L256
+ME	eq-ME18	eq	proofs/ME.md	263	#ME/L263
+ME	7.3　局部全变差与局部一致收敛	h3	proofs/ME.md	275	#ME/L275
+ME	eq-ME19	eq	proofs/ME.md	279	#ME/L279
+ME	eq-ME20	eq	proofs/ME.md	288	#ME/L288
+ME	8　熵损失控制局部构型误差	h2	proofs/ME.md	298	#ME/L298
+ME	8.1　从唯一性到局部误差	h3	proofs/ME.md	300	#ME/L300
+ME	th-ME-B	p	proofs/ME.md	302	#ME/L302
+ME	eq-ME21	eq	proofs/ME.md	313	#ME/L313
+ME	eq-ME22	eq	proofs/ME.md	338	#ME/L338
+ME	8.2　即使完整二体曲线相同，平方根阶仍不可提高	h3	proofs/ME.md	355	#ME/L355
+ME	eq-ME23	eq	proofs/ME.md	365	#ME/L365
+ME	eq-ME24	eq	proofs/ME.md	386	#ME/L386
+ME	8.3　相对熵率的精确公式和有限窗上界	h3	proofs/ME.md	394	#ME/L394
+ME	th-ME-C	p	proofs/ME.md	396	#ME/L396
+ME	eq-ME25	eq	proofs/ME.md	398	#ME/L398
+ME	eq-ME26	eq	proofs/ME.md	436	#ME/L436
+ME	8.4　窗口长大时的最优阶	h3	proofs/ME.md	449	#ME/L449
+ME	th-ME-D	p	proofs/ME.md	451	#ME/L451
+ME	eq-ME27	eq	proofs/ME.md	453	#ME/L453
+ME	eq-ME28	eq	proofs/ME.md	469	#ME/L469
+ME	eq-ME29	eq	proofs/ME.md	487	#ME/L487
+ME	eq-ME30	eq	proofs/ME.md	496	#ME/L496
+ME	eq-ME31	eq	proofs/ME.md	537	#ME/L537
+ME	8.5　观察窗从什么时候开始能区分两个实现	h3	proofs/ME.md	547	#ME/L547
+ME	th-ME-E	p	proofs/ME.md	549	#ME/L549
+ME	eq-ME32	eq	proofs/ME.md	558	#ME/L558
+ME	eq-ME33	eq	proofs/ME.md	581	#ME/L581
+ME	eq-ME34	eq	proofs/ME.md	600	#ME/L600
+ME	eq-ME35	eq	proofs/ME.md	631	#ME/L631
+ME	9　结论的范围	h2	proofs/ME.md	642	#ME/L642
+SR	从总量、候选分布或熵记录恢复全局势	title	proofs/SR.md	1	#SR/L1
+SR	1　哪些近似可用	h2	proofs/SR.md	9	#SR/L9
+SR	eq-SR1	eq	proofs/SR.md	13	#SR/L13
+SR	eq-SR2	eq	proofs/SR.md	22	#SR/L22
+SR	2　一个总量的等价性	h2	proofs/SR.md	29	#SR/L29
+SR	th-SR1	p	proofs/SR.md	31	#SR/L31
+SR	eq-SR3	eq	proofs/SR.md	35	#SR/L35
+SR	eq-SR4	eq	proofs/SR.md	45	#SR/L45
+SR	3　共用的场恢复	h2	proofs/SR.md	53	#SR/L53
+SR	eq-SR5	eq	proofs/SR.md	59	#SR/L59
+SR	eq-SR6	eq	proofs/SR.md	66	#SR/L66
+SR	eq-SR7	eq	proofs/SR.md	74	#SR/L74
+SR	eq-SR8	eq	proofs/SR.md	83	#SR/L83
+SR	eq-SR9	eq	proofs/SR.md	93	#SR/L93
+SR	4　一份试探同时估计许多格	h2	proofs/SR.md	100	#SR/L100
+SR	eq-SR10	eq	proofs/SR.md	104	#SR/L104
+SR	th-SR2	p	proofs/SR.md	113	#SR/L113
+SR	eq-SR11	eq	proofs/SR.md	115	#SR/L115
+SR	eq-SR12	eq	proofs/SR.md	128	#SR/L128
+SR	5　怎样使用足够好的试探	h2	proofs/SR.md	139	#SR/L139
+SR	eq-SR13	eq	proofs/SR.md	143	#SR/L143
+SR	eq-SR14	eq	proofs/SR.md	152	#SR/L152
+AR	硬杆、周期剖面与可重复的支撑区间	title	proofs/AR.md	1	#AR/L1
+AR	1　约定及平衡极限	h2	proofs/AR.md	9	#AR/L9
+AR	eq-AR1	eq	proofs/AR.md	19	#AR/L19
+AR	eq-AR2	eq	proofs/AR.md	29	#AR/L29
+AR	eq-AR3	eq	proofs/AR.md	39	#AR/L39
+AR	2　周期剖面与固定窗统计	h2	proofs/AR.md	51	#AR/L51
+AR	eq-AR4	eq	proofs/AR.md	61	#AR/L61
+AR	eq-AR5	eq	proofs/AR.md	78	#AR/L78
+AR	eq-AR6	eq	proofs/AR.md	90	#AR/L90
+AR	eq-AR7	eq	proofs/AR.md	99	#AR/L99
+AR	3　从接触段取得任意小曲率与四次支撑	h2	proofs/AR.md	114	#AR/L114
+AR	eq-AR8	eq	proofs/AR.md	118	#AR/L118
+AR	eq-AR9	eq	proofs/AR.md	133	#AR/L133
+AR	4　把新接触段送入指定小窗	h2	proofs/AR.md	152	#AR/L152
+AR	eq-AR10	eq	proofs/AR.md	158	#AR/L158
+K	K　长程估计的命题及所引公式	title	lemmas/K.md	1	#K/L1
+K	1　模型、范数与记号	h2	lemmas/K.md	7	#K/L7
+K	eq-K1	eq	lemmas/K.md	13	#K/L13
+K	eq-K2	eq	lemmas/K.md	25	#K/L25
+K	eq-K3	eq	lemmas/K.md	35	#K/L35
+K	2　主估计	h2	lemmas/K.md	43	#K/L43
+K	th-K1	p	lemmas/K.md	45	#K/L45
+K	eq-K4	eq	lemmas/K.md	47	#K/L47
+K	eq-K5	eq	lemmas/K.md	58	#K/L58
+K	th-K2	p	lemmas/K.md	67	#K/L67
+K	eq-K6	eq	lemmas/K.md	69	#K/L69
+K	eq-K7	eq	lemmas/K.md	82	#K/L82
+K	eq-K8	eq	lemmas/K.md	89	#K/L89
+K	3　用于精确修正的两个解析邻域	h2	lemmas/K.md	100	#K/L100
+K	eq-K9	eq	lemmas/K.md	104	#K/L104
+K	th-K3	p	lemmas/K.md	111	#K/L111
+K	eq-K10	eq	lemmas/K.md	113	#K/L113
+K	eq-K11	eq	lemmas/K.md	121	#K/L121
+K	eq-K12	eq	lemmas/K.md	130	#K/L130
+K	4　固定基底所需的事实	h2	lemmas/K.md	139	#K/L139
+K	th-K4	p	lemmas/K.md	141	#K/L141
+K	5　AK 所用的中间式	h2	lemmas/K.md	143	#K/L143
+K	eq-K14	eq	lemmas/K.md	147	#K/L147
+K	eq-K18	eq	lemmas/K.md	154	#K/L154
+K	eq-K24	eq	lemmas/K.md	163	#K/L163
+K	eq-K25	eq	lemmas/K.md	172	#K/L172
+K	eq-K39	eq	lemmas/K.md	183	#K/L183
+K	eq-K40	eq	lemmas/K.md	194	#K/L194
+K	eq-K47	eq	lemmas/K.md	205	#K/L205
+AK	长程涨落估计	title	proofs/AK.md	1	#AK/L1
+AK	1　结论及使用次序	h2	proofs/AK.md	9	#AK/L9
+AK	eq-AK1	eq	proofs/AK.md	15	#AK/L15
+AK	eq-AK2	eq	proofs/AK.md	24	#AK/L24
+AK	2　指数尾基底及切口	h2	proofs/AK.md	34	#AK/L34
+AK	3　高斯变换与两类场	h2	proofs/AK.md	61	#AK/L61
+AK	eq-AK3	eq	proofs/AK.md	65	#AK/L65
+AK	eq-AK4	eq	proofs/AK.md	85	#AK/L85
+AK	4　从局部核到带标记的乘积界	h2	proofs/AK.md	93	#AK/L93
+AK	eq-AK4a	eq	proofs/AK.md	99	#AK/L99
+AK	eq-AK5	eq	proofs/AK.md	113	#AK/L113
+AK	eq-AK6	eq	proofs/AK.md	131	#AK/L131
+AK	eq-AK7	eq	proofs/AK.md	150	#AK/L150
+AK	eq-AK8	eq	proofs/AK.md	158	#AK/L158
+AK	5　标记、重数与保留输入指数	h2	proofs/AK.md	167	#AK/L167
+AK	5.1　对数及标记的精确规则	h3	proofs/AK.md	169	#AK/L169
+AK	eq-AK9	eq	proofs/AK.md	173	#AK/L173
+AK	eq-AK9a	eq	proofs/AK.md	189	#AK/L189
+AK	eq-AK10	eq	proofs/AK.md	201	#AK/L201
+AK	5.2　不丢指数的两端求和引理	h3	proofs/AK.md	210	#AK/L210
+AK	eq-AK11	eq	proofs/AK.md	214	#AK/L214
+AK	eq-AK12	eq	proofs/AK.md	237	#AK/L237
+AK	eq-AK13	eq	proofs/AK.md	247	#AK/L247
+AK	5.3　从行和到权重函数空间	h3	proofs/AK.md	254	#AK/L254
+AK	6　环到直线及解析延拓	h2	proofs/AK.md	260	#AK/L260
+AK	7　有限环提取长程系数	h2	proofs/AK.md	278	#AK/L278
+AK	7.1　两个不同的截断	h3	proofs/AK.md	280	#AK/L280
+AK	eq-AK14	eq	proofs/AK.md	286	#AK/L286
+AK	7.2　Taylor 余项和连通性	h3	proofs/AK.md	295	#AK/L295
+AK	eq-AK15	eq	proofs/AK.md	299	#AK/L299
+AK	7.3　自由中心、差分和单线	h3	proofs/AK.md	318	#AK/L318
+AK	eq-AK16	eq	proofs/AK.md	322	#AK/L322
+AK	eq-AK17	eq	proofs/AK.md	336	#AK/L336
+AK	8　密度换元及全域下界	h2	proofs/AK.md	349	#AK/L349
+AK	eq-AK18	eq	proofs/AK.md	355	#AK/L355
+AD	从固定密度响应到精确匹配	title	proofs/AD.md	1	#AD/L1
+AD	1　匹配的精确含义	h2	proofs/AD.md	9	#AD/L9
+AD	eq-AD1	eq	proofs/AD.md	18	#AD/L18
+AD	eq-AD2	eq	proofs/AD.md	25	#AD/L25
+AD	2　场投影、重合点与移动原子	h2	proofs/AD.md	34	#AD/L34
+AD	eq-AD3	eq	proofs/AD.md	38	#AD/L38
+AD	eq-AD4	eq	proofs/AD.md	53	#AD/L53
+AD	eq-AD5	eq	proofs/AD.md	62	#AD/L62
+AD	eq-AD6	eq	proofs/AD.md	69	#AD/L69
+AD	3　初始响应与无权逆的传递	h2	proofs/AD.md	77	#AD/L77
+AD	eq-AD7	eq	proofs/AD.md	81	#AD/L81
+AD	eq-AD8	eq	proofs/AD.md	94	#AD/L94
+AD	4　宽卷积、固定窗相消与全域余项	h2	proofs/AD.md	101	#AD/L101
+AD	eq-AD9	eq	proofs/AD.md	111	#AD/L111
+AD	eq-AD10	eq	proofs/AD.md	121	#AD/L121
+AD	eq-AD11	eq	proofs/AD.md	133	#AD/L133
+AD	eq-AD12	eq	proofs/AD.md	147	#AD/L147
+AD	5　逆的两部分	h2	proofs/AD.md	156	#AD/L156
+AD	eq-AD13	eq	proofs/AD.md	160	#AD/L160
+AD	eq-AD14	eq	proofs/AD.md	168	#AD/L168
+AD	6　有限阶导数与最后一个弱方向	h2	proofs/AD.md	176	#AD/L176
+AD	eq-AD15	eq	proofs/AD.md	182	#AD/L182
+AD	eq-AD16	eq	proofs/AD.md	192	#AD/L192
+AD	eq-AD17	eq	proofs/AD.md	199	#AD/L199
+AD	eq-AD18	eq	proofs/AD.md	216	#AD/L216
+AD	7　预选幂次与两次压缩	h2	proofs/AD.md	225	#AD/L225
+AD	eq-AD19	eq	proofs/AD.md	229	#AD/L229
+AZ	局部读取为何不能保证全局整列反演	title	proofs/AZ.md	1	#AZ/L1
+AZ	1　待证命题与反证结构	h2	proofs/AZ.md	9	#AZ/L9
+AZ	eq-AZ1	eq	proofs/AZ.md	13	#AZ/L13
+AZ	2　两种同时最优的形状	h2	proofs/AZ.md	25	#AZ/L25
+AZ	eq-AZ2	eq	proofs/AZ.md	29	#AZ/L29
+AZ	eq-AZ3	eq	proofs/AZ.md	39	#AZ/L39
+AZ	eq-AZ4	eq	proofs/AZ.md	63	#AZ/L63
+AZ	eq-AZ5	eq	proofs/AZ.md	72	#AZ/L72
+AZ	3　矩与压缩率的匹配	h2	proofs/AZ.md	82	#AZ/L82
+AZ	eq-AZ6	eq	proofs/AZ.md	86	#AZ/L86
+AZ	eq-AZ7	eq	proofs/AZ.md	101	#AZ/L101
+AZ	eq-AZ8	eq	proofs/AZ.md	111	#AZ/L111
+AZ	eq-AZ9	eq	proofs/AZ.md	119	#AZ/L119
+AZ	4　初始精确匹配及全局支撑	h2	proofs/AZ.md	129	#AZ/L129
+AZ	eq-AZ10	eq	proofs/AZ.md	140	#AZ/L140
+AZ	eq-AZ11	eq	proofs/AZ.md	148	#AZ/L148
+AZ	eq-AZ12	eq	proofs/AZ.md	157	#AZ/L157
+AZ	5　如何使两边的势总量分离	h2	proofs/AZ.md	165	#AZ/L165
+AZ	eq-AZ13	eq	proofs/AZ.md	169	#AZ/L169
+AZ	eq-AZ14	eq	proofs/AZ.md	189	#AZ/L189
+AZ	6　同一轮的消项与真实校正	h2	proofs/AZ.md	200	#AZ/L200
+AZ	eq-AZ15	eq	proofs/AZ.md	213	#AZ/L213
+AZ	eq-AZ16	eq	proofs/AZ.md	221	#AZ/L221
+AZ	7　多轮延续及高总量的真实 Gibbs 输入	h2	proofs/AZ.md	229	#AZ/L229
+AZ	eq-AZ17	eq	proofs/AZ.md	233	#AZ/L233
+AZ	eq-AZ18	eq	proofs/AZ.md	240	#AZ/L240
+AZ	eq-AZ19	eq	proofs/AZ.md	253	#AZ/L253
+AZ	eq-AZ20	eq	proofs/AZ.md	264	#AZ/L264
+AZ	eq-AZ21	eq	proofs/AZ.md	271	#AZ/L271
+AZ	8　由高输入返回可继续的低侧族	h2	proofs/AZ.md	278	#AZ/L278
+AZ	eq-AZ22	eq	proofs/AZ.md	284	#AZ/L284
+AZ	eq-AZ23	eq	proofs/AZ.md	301	#AZ/L301
+AZ	9　将物理构造交给整列下界	h2	proofs/AZ.md	312	#AZ/L312
+AZ	10　边界与可反驳点	h2	proofs/AZ.md	320	#AZ/L320
+H	H　第四篇变密度下界所用的热力学引理	title	lemmas/H.md	1	#H/L1
+H	一　局部与热力学读数（节选）	h2	lemmas/H.md	9	#H/L9
+H	1　局部数据	h2	lemmas/H.md	10	#H/L10
+H	eq-H1	eq	lemmas/H.md	16	#H/L16
+H	2　无量纲热力学读数	h2	lemmas/H.md	26	#H/L26
+H	eq-H2	eq	lemmas/H.md	30	#H/L30
+H	eq-H3	eq	lemmas/H.md	38	#H/L38
+H	eq-H6	eq	lemmas/H.md	49	#H/L49
+H	eq-H7	eq	lemmas/H.md	58	#H/L58
+H	三　两种同等有利的非均匀密度	h1	lemmas/H.md	64	#H/L64
+H	eq-H16	eq	lemmas/H.md	68	#H/L68
+H	eq-H17	eq	lemmas/H.md	76	#H/L76
+H	eq-H18	eq	lemmas/H.md	86	#H/L86
+H	1　需要的极值点	h2	lemmas/H.md	94	#H/L94
+H	th-H3	p	lemmas/H.md	96	#H/L96
+H	eq-H19	eq	lemmas/H.md	98	#H/L98
+H	eq-H20	eq	lemmas/H.md	110	#H/L110
+H	eq-H21	eq	lemmas/H.md	122	#H/L122
+H	eq-H22	eq	lemmas/H.md	129	#H/L129
+H	eq-H23	eq	lemmas/H.md	136	#H/L136
+H	2　雅可比	h2	lemmas/H.md	144	#H/L144
+H	eq-H24	eq	lemmas/H.md	148	#H/L148
+H	四　圆周极值的有限证明	h1	lemmas/H.md	157	#H/L157
+H	1　根与积分	h2	lemmas/H.md	161	#H/L161
+H	eq-H25	eq	lemmas/H.md	165	#H/L165
+H	eq-H26	eq	lemmas/H.md	179	#H/L179
+H	eq-H27	eq	lemmas/H.md	188	#H/L188
+H	2　候选附近没有第二个最优方向	h2	lemmas/H.md	198	#H/L198
+H	eq-H28	eq	lemmas/H.md	202	#H/L202
+H	eq-H29	eq	lemmas/H.md	212	#H/L212
+H	eq-H30	eq	lemmas/H.md	225	#H/L225
+H	3　外部的有限覆盖	h2	lemmas/H.md	243	#H/L243
+H	eq-H31	eq	lemmas/H.md	247	#H/L247
+H	eq-H32	eq	lemmas/H.md	255	#H/L255
+H	eq-H33	eq	lemmas/H.md	262	#H/L262
+H	eq-H34	eq	lemmas/H.md	273	#H/L273
+H	五　远处的两条边和三条边	h1	lemmas/H.md	286	#H/L286
+H	1　固定密度的势微分	h2	lemmas/H.md	290	#H/L290
+H	eq-H35	eq	lemmas/H.md	294	#H/L294
+H	eq-H36	eq	lemmas/H.md	314	#H/L314
+H	2　平移后的极限	h2	lemmas/H.md	323	#H/L323
+H	eq-H37	eq	lemmas/H.md	335	#H/L335
+H	eq-H38	eq	lemmas/H.md	345	#H/L345
+H	3　证明三边公式	h2	lemmas/H.md	357	#H/L357
+H	eq-H39	eq	lemmas/H.md	361	#H/L361
+H	eq-H40	eq	lemmas/H.md	371	#H/L371
+H	4　哪些导数可以通过这个极限	h2	lemmas/H.md	391	#H/L391
+H	六　微观自由能的非退化条件（节选）	h1	lemmas/H.md	397	#H/L397
+H	1　起点与参数映射	h2	lemmas/H.md	399	#H/L399
+H	eq-H41	eq	lemmas/H.md	403	#H/L403
+H	eq-H42	eq	lemmas/H.md	413	#H/L413
+H	th-H4	p	lemmas/H.md	426	#H/L426
+H	eq-H43	eq	lemmas/H.md	428	#H/L428
+H	2　固定归一二体曲线时的密度导数	h2	lemmas/H.md	437	#H/L437
+H	eq-H44	eq	lemmas/H.md	447	#H/L447
+H	eq-H45	eq	lemmas/H.md	457	#H/L457
+H	3　三次微分排除 (H45)	h2	lemmas/H.md	464	#H/L464
+H	eq-H46	eq	lemmas/H.md	474	#H/L474
+H	eq-H47	eq	lemmas/H.md	502	#H/L502
+H	eq-H48	eq	lemmas/H.md	521	#H/L521
+H	七　把两份二体曲线精确配在一起	h1	lemmas/H.md	536	#H/L536
+H	1　从圆周积分得到可调的分布	h2	lemmas/H.md	538	#H/L538
+H	eq-H53	eq	lemmas/H.md	542	#H/L542
+H	eq-H54	eq	lemmas/H.md	555	#H/L555
+H	eq-H55	eq	lemmas/H.md	570	#H/L570
+H	th-H5	p	lemmas/H.md	583	#H/L583
+H	eq-H56	eq	lemmas/H.md	585	#H/L585
+H	2　初始微观匹配及首项	h2	lemmas/H.md	611	#H/L611
+H	eq-H57	eq	lemmas/H.md	615	#H/L615
+H	eq-H58	eq	lemmas/H.md	624	#H/L624
+H	eq-H59	eq	lemmas/H.md	641	#H/L641
+H	3　无限次匹配时究竟沿用哪些估计	h2	lemmas/H.md	651	#H/L651
+H	eq-H60	eq	lemmas/H.md	661	#H/L661
+H	八　同时调准两个读数	h1	lemmas/H.md	675	#H/L675
+H	1　先给两支都定义连续的量	h2	lemmas/H.md	677	#H/L677
+H	eq-H61	eq	lemmas/H.md	681	#H/L681
+H	eq-H62	eq	lemmas/H.md	694	#H/L694
+H	2　一个固定步骤中能量的极限	h2	lemmas/H.md	702	#H/L702
+H	eq-H63	eq	lemmas/H.md	706	#H/L706
+H	eq-H64	eq	lemmas/H.md	721	#H/L721
+H	3　独立的两个分量	h2	lemmas/H.md	728	#H/L728
+H	eq-H65	eq	lemmas/H.md	732	#H/L732
+H	eq-H66	eq	lemmas/H.md	744	#H/L744
+H	eq-H67	eq	lemmas/H.md	763	#H/L763
+H	eq-H68	eq	lemmas/H.md	774	#H/L774
+H	eq-H69	eq	lemmas/H.md	785	#H/L785
+H	4　取权与求根必须同时做	h2	lemmas/H.md	793	#H/L793
+H	eq-H70	eq	lemmas/H.md	799	#H/L799
+H	5　第二侧的真实输入	h2	lemmas/H.md	808	#H/L808
+H	eq-H71	eq	lemmas/H.md	814	#H/L814
+H	九　权重落在端点时怎样延续	h1	lemmas/H.md	822	#H/L822
+H	1　把第一侧有限轮的剖面实现出来	h2	lemmas/H.md	826	#H/L826
+H	eq-H72	eq	lemmas/H.md	830	#H/L830
+H	eq-H73	eq	lemmas/H.md	838	#H/L838
+H	eq-H74	eq	lemmas/H.md	849	#H/L849
+H	eq-H75	eq	lemmas/H.md	860	#H/L860
+H	2　极限两支等高	h2	lemmas/H.md	867	#H/L867
+H	3　只有一支严格最高	h2	lemmas/H.md	875	#H/L875
+H	eq-H76	eq	lemmas/H.md	881	#H/L881
+H	eq-H77	eq	lemmas/H.md	891	#H/L891
+H	eq-H78	eq	lemmas/H.md	902	#H/L902
+H	eq-H79	eq	lemmas/H.md	911	#H/L911
+H	eq-H80	eq	lemmas/H.md	918	#H/L918
+H	eq-H81	eq	lemmas/H.md	925	#H/L925
+H	4　两个长度的顺序	h2	lemmas/H.md	934	#H/L934
+H	5　开放余量和下一轮	h2	lemmas/H.md	946	#H/L946
+H	eq-H82	eq	lemmas/H.md	950	#H/L950
+H	eq-H83	eq	lemmas/H.md	960	#H/L960
+HR	H 所引的公式和局部引理	title	lemmas/H-refs.md	1	#HR/L1
+HR	1　微观解析邻域、响应与相容的逆	h2	lemmas/H-refs.md	9	#HR/L9
+HR	eq-T30	eq	lemmas/H-refs.md	14	#HR/L14
+HR	eq-T31	eq	lemmas/H-refs.md	26	#HR/L26
+HR	eq-K16	eq	lemmas/H-refs.md	41	#HR/L41
+HR	eq-D1	eq	lemmas/H-refs.md	49	#HR/L49
+HR	eq-D2	eq	lemmas/H-refs.md	56	#HR/L56
+HR	D　从一轮传给下一轮	h3	lemmas/H-refs.md	64	#HR/L64
+HR	eq-D3	eq	lemmas/H-refs.md	68	#HR/L68
+HR	th-D1	p	lemmas/H-refs.md	75	#HR/L75
+HR	eq-D4	eq	lemmas/H-refs.md	77	#HR/L77
+HR	eq-D5	eq	lemmas/H-refs.md	85	#HR/L85
+HR	th-D2	p	lemmas/H-refs.md	96	#HR/L96
+HR	eq-D6	eq	lemmas/H-refs.md	98	#HR/L98
+HR	eq-D7	eq	lemmas/H-refs.md	107	#HR/L107
+HR	th-D3	p	lemmas/H-refs.md	115	#HR/L115
+HR	eq-D8	eq	lemmas/H-refs.md	117	#HR/L117
+HR	D　密度分布也随势改变	h3	lemmas/H-refs.md	126	#HR/L126
+HR	eq-D10	eq	lemmas/H-refs.md	130	#HR/L130
+HR	eq-D11	eq	lemmas/H-refs.md	137	#HR/L137
+HR	eq-D12	eq	lemmas/H-refs.md	146	#HR/L146
+HR	eq-D13	eq	lemmas/H-refs.md	155	#HR/L155
+HR	D　连续性与工作空间	h3	lemmas/H-refs.md	161	#HR/L161
+HR	eq-D14	eq	lemmas/H-refs.md	168	#HR/L168
+HR	th-D4	p	lemmas/H-refs.md	174	#HR/L174
+HR	D　用局部性把逆带回包络范数	h3	lemmas/H-refs.md	184	#HR/L184
+HR	th-D5	p	lemmas/H-refs.md	186	#HR/L186
+HR	eq-D16	eq	lemmas/H-refs.md	188	#HR/L188
+HR	eq-D17	eq	lemmas/H-refs.md	198	#HR/L198
+HR	eq-D30	eq	lemmas/H-refs.md	208	#HR/L208
+HR	eq-D37	eq	lemmas/H-refs.md	214	#HR/L214
+HR	eq-D50	eq	lemmas/H-refs.md	220	#HR/L220
+HR	eq-D52	eq	lemmas/H-refs.md	226	#HR/L226
+HR	2　硬杆接触段与圆周剖面	h2	lemmas/H-refs.md	232	#HR/L232
+HR	eq-N10	eq	lemmas/H-refs.md	236	#HR/L236
+HR	eq-N11	eq	lemmas/H-refs.md	242	#HR/L242
+HR	eq-N12	eq	lemmas/H-refs.md	250	#HR/L250
+HR	eq-N13	eq	lemmas/H-refs.md	255	#HR/L255
+HR	eq-N14	eq	lemmas/H-refs.md	262	#HR/L262
+HR	eq-N15	eq	lemmas/H-refs.md	269	#HR/L269
+HR	eq-N16	eq	lemmas/H-refs.md	275	#HR/L275
+HR	eq-N17	eq	lemmas/H-refs.md	283	#HR/L283
+HR	eq-N18	eq	lemmas/H-refs.md	288	#HR/L288
+HR	eq-S31	eq	lemmas/H-refs.md	299	#HR/L299
+HR	eq-S32	eq	lemmas/H-refs.md	305	#HR/L305
+HR	eq-S33	eq	lemmas/H-refs.md	314	#HR/L314
+HR	eq-S34	eq	lemmas/H-refs.md	320	#HR/L320
+HR	eq-S35	eq	lemmas/H-refs.md	325	#HR/L325
+HR	eq-S36	eq	lemmas/H-refs.md	331	#HR/L331
+HR	3　两侧匹配的坐标	h2	lemmas/H-refs.md	339	#HR/L339
+HR	eq-Z3	eq	lemmas/H-refs.md	343	#HR/L343
+HR	eq-Z4	eq	lemmas/H-refs.md	349	#HR/L349
+HR	eq-Z5	eq	lemmas/H-refs.md	354	#HR/L354
+HR	eq-Z6	eq	lemmas/H-refs.md	359	#HR/L359
+HR	eq-Z20	eq	lemmas/H-refs.md	365	#HR/L365
+HR	eq-Z23	eq	lemmas/H-refs.md	375	#HR/L375
+HR	eq-Z24	eq	lemmas/H-refs.md	381	#HR/L381
+HR	eq-Z25	eq	lemmas/H-refs.md	387	#HR/L387
+HR	eq-Z26	eq	lemmas/H-refs.md	393	#HR/L393
+HR	eq-Z27	eq	lemmas/H-refs.md	399	#HR/L399
+HR	eq-Z40	eq	lemmas/H-refs.md	407	#HR/L407
+HR	eq-Z41	eq	lemmas/H-refs.md	412	#HR/L412
+HR	eq-Z42	eq	lemmas/H-refs.md	420	#HR/L420
+HR	eq-Z43	eq	lemmas/H-refs.md	426	#HR/L426
+HR	eq-Z44	eq	lemmas/H-refs.md	432	#HR/L432
+HR	eq-Z45	eq	lemmas/H-refs.md	438	#HR/L438
+HR	eq-Z46	eq	lemmas/H-refs.md	448	#HR/L448
+HR	eq-Z47	eq	lemmas/H-refs.md	455	#HR/L455
+HR	eq-Z48	eq	lemmas/H-refs.md	461	#HR/L461
+HR	eq-Z53	eq	lemmas/H-refs.md	470	#HR/L470
+HR	eq-Z54	eq	lemmas/H-refs.md	476	#HR/L476
+HR	eq-Z59	eq	lemmas/H-refs.md	484	#HR/L484
+HR	eq-Z63	eq	lemmas/H-refs.md	490	#HR/L490
+HR	eq-Z64	eq	lemmas/H-refs.md	497	#HR/L497
+HR	eq-Z67	eq	lemmas/H-refs.md	502	#HR/L502
+HR	4　第一轮调制与以后的小步	h2	lemmas/H-refs.md	510	#HR/L510
+HR	th-Z4	p	lemmas/H-refs.md	514	#HR/L514
+HR	eq-Z29	eq	lemmas/H-refs.md	516	#HR/L516
+HR	eq-Z83	eq	lemmas/H-refs.md	542	#HR/L542
+HR	eq-Z84	eq	lemmas/H-refs.md	551	#HR/L551
+HR	Z　同时有上下界的频率构造	h3	lemmas/H-refs.md	558	#HR/L558
+HR	th-Z10	p	lemmas/H-refs.md	560	#HR/L560
+HR	eq-Z85	eq	lemmas/H-refs.md	562	#HR/L562
+HR	eq-Z86	eq	lemmas/H-refs.md	573	#HR/L573
+HR	eq-Z87	eq	lemmas/H-refs.md	585	#HR/L585
+HR	eq-Z88	eq	lemmas/H-refs.md	593	#HR/L593
+HR	eq-Z89	eq	lemmas/H-refs.md	603	#HR/L603
+HR	eq-Z90	eq	lemmas/H-refs.md	616	#HR/L616
+HR	eq-Z91	eq	lemmas/H-refs.md	624	#HR/L624
+HR	eq-Z34	eq	lemmas/H-refs.md	637	#HR/L637
+HR	eq-Z35	eq	lemmas/H-refs.md	644	#HR/L644
+HR	eq-Z36	eq	lemmas/H-refs.md	653	#HR/L653
+HR	5　有限轮的共同参数	h2	lemmas/H-refs.md	663	#HR/L663
+HR	6　高侧的极限与核外曲线	h2	lemmas/H-refs.md	679	#HR/L679
+HR	eq-Z92	eq	lemmas/H-refs.md	683	#HR/L683
+HR	eq-Z106	eq	lemmas/H-refs.md	696	#HR/L696
+Review	证明状态与独立复核重点	title	materials/Review.md	1	#Review/L1
+Review	1　读者可以据此作何判断	h2	materials/Review.md	7	#Review/L7
+Review	2　逐篇复核路线	h2	materials/Review.md	17	#Review/L17
+Review	Ⅰ　一般存在性与最大熵	h3	materials/Review.md	19	#Review/L19
+Review	Ⅱ　分箱反演与极限层数	h3	materials/Review.md	25	#Review/L25
+Review	Ⅲ　局部观测的整列下界	h3	materials/Review.md	29	#Review/L29
+Review	Ⅳ　热力学读数与全局恢复	h3	materials/Review.md	35	#Review/L35
+Review	Ⅴ　稳定性、窗口与最优误差	h3	materials/Review.md	41	#Review/L41
+Review	Ⅵ　低密度反演与 IBI	h3	materials/Review.md	45	#Review/L45
+Review	3　如何报告可复查的分歧	h2	materials/Review.md	49	#Review/L49
+Ref	相关文献与本集的研究边界	title	materials/References.md	1	#Ref/L1
+Ref	1　可实现性、唯一性和变分取等	h2	materials/References.md	7	#Ref/L7
+Ref	2　稳定性与线性响应	h2	materials/References.md	17	#Ref/L17
+Ref	3　低密度反演和算法	h2	materials/References.md	23	#Ref/L23

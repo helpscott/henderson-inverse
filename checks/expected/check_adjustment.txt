@@ -1,0 +1,13 @@
+Continuum rods, one pair test. Exact sector volumes and 65-digit optimization.
+   4  x0=-0.0539458526 x1=-0.0100425220  density=0.5539458526  pair_bin=0.2357201031
+   8  x0=-0.0274739354 x1=-0.0050567609  density=0.5274739354  pair_bin=0.2756061923
+  16  x0=-0.0138365443 x1=-0.0025408509  density=0.5138365443  pair_bin=0.2957334722
+  32  x0=-0.0069433936 x1=-0.0012735600  density=0.5069433936  pair_bin=0.3058717992
+  64  x0=-0.0034780118 x1=-0.0006375663  density=0.5034780118  pair_bin=0.3109597490
+ 128  x0=-0.0017405890 x1=-0.0003189801  density=0.5017405890  pair_bin=0.3135084390
+Field and pair gradients and Hessians passed 72 centered-difference comparisons.
+Toy two-state selection with target second weight 0.7.
+V=      100 shift=0.103892714  adjusted weight=0.596107286
+V=    10000 shift=0.010079975  adjusted weight=0.689920025
+V=  1000000 shift=0.001000843  adjusted weight=0.698999157
+V=100000000 shift=0.000100008  adjusted weight=0.699899992

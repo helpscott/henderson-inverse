@@ -1,0 +1,6 @@
+F14,F16,F20-F21,F29-F31 | exact symbol jets 1875 | rod c 4/27 | density curvature -2
+F12,F23,F28 | Hessian derivatives 192 | independent window reconstructions 64
+F47-F48 | finite-rank determinants 240 | forced singular cases 16
+F50-F51 | exact spectral identities 420 | naive scaling failures 361
+F73-F74 | prefix and whole-piece equalities 22528 | changes beyond kept window 10240 | answer membership tests 90112
+PASS | finite rational tests only, no verification of analytic continuation or thermodynamic limits

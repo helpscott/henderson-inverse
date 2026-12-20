@@ -1,0 +1,4 @@
+FR8-FR11: 12 covariances (including singular), 2016 binary configurations, exact equality; wrong diagonal detected on 2004
+L7: left and right residuals correct on 240 rational matrix triples; 239 distinct left/right pairs
+FR2: circular weighted block checks = 1250 ; largest normalized one-endpoint ratio = 2384185791015625/1521681143169024
+All finite operator checks passed.

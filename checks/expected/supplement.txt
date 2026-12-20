@@ -1,0 +1,6 @@
+Sections 17 and 23: 48 finite reference changes and gaps: PASS
+Contact equations: c=-8.000000000, offset=0.000000000 (absolute), field=-2.874129019
+C.2 conditional energy excludes exterior pair: PASS (6 empty-interval regressions, including D=9/8)
+Appendix C.2: 6 gap normalizations, 4680 ordered configurations: PASS
+Appendix D: count variance = -3/16, objective bound = -3a/128: PASS
+Additional case: rho=1/2, k=1/1000 outside unit core, bound = -1741a/32000: PASS

@@ -1,0 +1,13 @@
+{
+  "name": "henderson-inverse",
+  "private": true,
+  "version": "1.0.0",
+  "description": "The inverse Henderson problem | Six research manuscripts and reproducibility materials",
+  "scripts": {
+    "test": "node tools/test-reader.cjs",
+    "typeset": "node tools/print.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

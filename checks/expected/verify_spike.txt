@@ -1,0 +1,9 @@
+N9 protected Poisson cuts: 284 grid displacements
+N13 sliding window with diagonal subtraction: 287 weighted cycles
+N30-N31 rational enclosures: 0.65058286834 < one b < 0.65058286836
+N53-N54 direct vs projected cumulants: 2160 legal states, 86 matrix entries, all finite Schur pivots positive
+N55-N56 distinct and shared-cell projections: 415 alternating differences
+N28-N29 and N75-N83 phase integrals and signs: 406 profiles
+N72-N74 strict improvements with unchanged moments: 294
+N40 alternating sign on an affine interval: 23 exact strict inequalities
+PASS. Finite checks only. No infinite-volume Gibbs or convergence claim certified.
